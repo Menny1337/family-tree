@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>אבא, זיכרונות מהמשפחה</title>
+<style>
+:root{color-scheme:light;--ink:#172f3a;--muted:#435762;--accent:#155d55;--accent-dark:#104940;--line:#b8c8ca;--paper:#fff;--page:#f7f2e9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font-family:Arial,"Noto Sans Hebrew",sans-serif;font-size:20px;line-height:1.65;overflow-wrap:anywhere}
+main{width:min(100% - 32px,730px);margin:28px auto 44px}
+.card{background:var(--paper);border:1px solid #e0e4e1;border-radius:24px;padding:32px;box-shadow:0 8px 25px #223d3b0b}
+.intro{border-top:6px solid var(--accent)}
+.tag{display:inline-block;margin:0 0 12px;color:var(--accent);font-size:17px;font-weight:700}
+h1,h2,p{margin-top:0}
+h1{margin-bottom:12px;font-size:38px;line-height:1.22;letter-spacing:-.35px}
+h2{margin-bottom:6px;font-size:25px;line-height:1.35}
+.intro p{margin-bottom:12px}
+.intro .note{color:var(--muted);margin-bottom:18px}
+.intro .actions{margin:20px 0 10px}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+button{display:inline-flex;align-items:center;justify-content:center;min-height:54px;border:2px solid var(--accent);border-radius:13px;padding:10px 18px;background:var(--accent);color:white;font:700 20px/1.4 Arial,"Noto Sans Hebrew",sans-serif;cursor:pointer;text-align:center}
+button:hover{background:var(--accent-dark);border-color:var(--accent-dark)}
+button:focus-visible,summary:focus-visible,textarea:focus-visible{outline:3px solid #a24b08;outline-offset:3px}
+.secondary{background:white;color:var(--accent)}
+.secondary:hover{background:#edf6f3;color:var(--accent-dark);border-color:var(--accent-dark)}
+.status{margin:8px 0 0;color:var(--muted);font-size:17px;line-height:1.5}
+.status[data-kind="warning"]{color:#79430a}
+.questions{margin-top:24px}
+.questions h2{margin-bottom:8px}
+.section-note{margin:0 0 24px;color:var(--muted);font-size:18px}
+.field{margin:0 0 25px}
+.field:last-child{margin-bottom:0}
+label{display:block;margin-bottom:5px;font-size:22px;font-weight:700;line-height:1.4}
+.hint{margin:0 0 8px;color:var(--muted);font-size:18px;line-height:1.5}
+textarea{display:block;width:100%;min-height:110px;resize:vertical;border:2px solid #778f94;border-radius:12px;padding:12px 13px;background:#fff;color:var(--ink);font:20px/1.6 Arial,"Noto Sans Hebrew",sans-serif;overflow-wrap:anywhere}
+textarea::placeholder{color:#52646b;opacity:1}
+textarea:focus{border-color:var(--accent)}
+.end{margin-top:24px}
+.end p{margin-bottom:12px}
+.end .status{margin-bottom:0}
+details{margin-top:20px;border:1px solid var(--line);border-radius:13px;padding:13px 15px}
+summary{cursor:pointer;color:var(--accent);font-weight:700;min-height:36px}
+details p{margin:10px 0}
+details textarea{min-height:200px;font-size:18px}
+.footer{text-align:center;color:var(--muted);font-size:16px;margin:18px 0 0}
+[hidden]{display:none!important}
+@media(max-width:520px){main{width:calc(100% - 20px);margin:12px auto 28px}.card{padding:22px 17px;border-radius:19px}h1{font-size:32px}h2{font-size:23px}label{font-size:21px}textarea{font-size:20px}.actions{flex-direction:column}.actions button{width:100%}}
+@media(prefers-reduced-motion:no-preference){button{transition:background-color .15s,border-color .15s}}
+</style>
+</head>
+<body>
+<main>
+<header class="card intro">
+<p class="tag">למשפחה, באהבה</p>
+<h1>אבא, זיכרונות מהמשפחה</h1>
+<p>אבא, אם אתה זוכר משהו על המשפחה בבגדאד ובתימן, אשמח שתכתוב כאן.</p>
+<p class="note">לא צריך לענות על הכול. אפשר להשאיר ריק או לכתוב ״לא יודע״. גם אם אתה זוכר רק חלק, זה עוזר. אין צורך לנחש.</p>
+<p id="storage" class="status" role="status">הטיוטה תישמר אוטומטית במכשיר הזה, אם הדפדפן מאפשר זאת.</p>
+<div class="actions"><button type="button" class="save">שמירת התשובות בקובץ</button></div>
+<p class="hint">כדי לשלוח למני: שמור קובץ ושלח אותו אליי בהודעה. העמוד לא שולח כלום בעצמו.</p>
+<p class="status download-status" role="status" aria-live="polite"></p>
+</header>
+<noscript><p class="card">בלי JavaScript אפשר לכתוב כאן, אבל אין שמירה אוטומטית או הורדה. אפשר לסמן ולהעתיק את התשובות בעצמך.</p></noscript>
+<section class="card questions" aria-labelledby="questions-title">
+<h2 id="questions-title">השאלות על המשפחה</h2>
+<p class="section-note">כתוב מתחת לכל שאלה. אם אתה לא בטוח, אפשר לכתוב בערך.</p>
+<div class="field"><label for="baghdad-surname">1. מה היה שם המשפחה המקורי בבגדאד?</label><p id="baghdad-surname-hint" class="hint">אם אתה זוכר איך קראו למשפחה בבגדאד, כתוב כאן.</p><textarea id="baghdad-surname" rows="3" dir="auto" aria-describedby="baghdad-surname-hint" placeholder="אפשר לכתוב כאן…" autocomplete="off"></textarea></div>
+<div class="field"><label for="farha-maiden">2. מה היה שם הנעורים של פרחה?</label><p id="farha-maiden-hint" class="hint">כלומר, שם המשפחה שלה לפני הנישואים, אם אתה יודע.</p><textarea id="farha-maiden" rows="3" dir="auto" aria-describedby="farha-maiden-hint" placeholder="אפשר לכתוב כאן…" autocomplete="off"></textarea></div>
+<div class="field"><label for="yohanan-siblings">3. איך קראו לאחים ולאחיות של יוחנן?</label><p id="yohanan-siblings-hint" class="hint">כתוב את השמות שאתה זוכר. אפשר לכתוב גם כינוי, אם אתה זוכר.</p><textarea id="yohanan-siblings" rows="3" dir="auto" aria-describedby="yohanan-siblings-hint" placeholder="אפשר לכתוב כאן…" autocomplete="off"></textarea></div>
+<div class="field"><label for="farha-siblings">4. איך קראו לאחים ולאחיות של פרחה?</label><p id="farha-siblings-hint" class="hint">כתוב את השמות שאתה זוכר. אפשר לכתוב גם כינוי, אם אתה זוכר.</p><textarea id="farha-siblings" rows="3" dir="auto" aria-describedby="farha-siblings-hint" placeholder="אפשר לכתוב כאן…" autocomplete="off"></textarea></div>
+<div class="field"><label for="yemen-village">5. מאיזה כפר בתימן הגיעה משפחת ערבה?</label><p id="yemen-village-hint" class="hint">אם אתה זוכר את שם הכפר או את המקום, כתוב כאן.</p><textarea id="yemen-village" rows="3" dir="auto" aria-describedby="yemen-village-hint" placeholder="אפשר לכתוב כאן…" autocomplete="off"></textarea></div>
+<div class="field"><label for="david-arava">6. האם מישהו במשפחה מכיר את דוד ערבה?</label><p id="david-arava-hint" class="hint">אם אתה יודע על מישהו שמכיר אותו, אפשר לכתוב מי. אם לא, אפשר להשאיר ריק.</p><textarea id="david-arava" rows="3" dir="auto" aria-describedby="david-arava-hint" placeholder="אפשר לכתוב כאן…" autocomplete="off"></textarea></div>
+<div class="field"><label for="david-book">7. האם למישהו יש את הספר ״מארץ תימן לארץ ישראל״ של דוד ערבה?</label><p id="david-book-hint" class="hint">אם אתה יודע למי יש את הספר, כתוב כאן. אין צורך להעלות את הספר.</p><textarea id="david-book" rows="3" dir="auto" aria-describedby="david-book-hint" placeholder="אפשר לכתוב כאן…" autocomplete="off"></textarea></div>
+</section>
+<section class="card end" aria-labelledby="end-title">
+<h2 id="end-title">סיימת? אפשר לשמור עכשיו.</h2>
+<p>אפשר לשמור גם חלק מהתשובות ולחזור אחר כך. השמירה האוטומטית היא רק בדפדפן הזה, במכשיר הזה; היא לא נשלחת למני. כדאי לשמור קובץ לפני סגירה.</p>
+<div class="actions"><button type="button" class="save">שמירת התשובות בקובץ</button><button type="button" id="copy" class="secondary">העתקת התשובות</button></div>
+<p class="hint">כדי לשלוח למני: אפשר לשלוח את הקובץ או להדביק את התשובות בהודעה ולשלוח אליי. אם ההורדה לא נפתחת, אפשר להעתיק את התשובות למטה.</p>
+<p class="status download-status" role="status" aria-live="polite"></p>
+<p id="copy-status" class="status" role="status" aria-live="polite"></p>
+<details id="fallback"><summary>אין הורדה או העתקה? אפשר לסמן את התשובות כאן</summary><p>לחץ בתוך התיבה, סמן את כל הטקסט והעתק. אפשר להדביק אותו בהודעה ולשלוח למני.</p><textarea id="plain" rows="8" dir="rtl" readonly aria-label="התשובות להעתקה"></textarea></details>
+</section>
+<p class="footer">תודה, אבא. כל זיכרון קטן יכול לעזור.</p>
+</main>
+<script>
+(function(){
+"use strict";
+var key="menny-family-memories-aba-v1";
+var filename="תשובות-אבא.txt";
+var title="תשובות של אבא";
+var fields=Array.prototype.slice.call(document.querySelectorAll(".field textarea"));
+var storageStatus=document.getElementById("storage");
+var downloadStatuses=Array.prototype.slice.call(document.querySelectorAll(".download-status"));
+var copyStatus=document.getElementById("copy-status");
+var fallback=document.getElementById("fallback");
+var plain=document.getElementById("plain");
+var copyButton=document.getElementById("copy");
+var draft={};
+function notify(node,text,warning){node.textContent=text;node.dataset.kind=warning?"warning":"normal";}
+function storageBlocked(){notify(storageStatus,"הדפדפן לא מאפשר שמירה אוטומטית כאן. אפשר להמשיך לכתוב ולהוריד קובץ או להעתיק את התשובות למטה.",true);}
+function values(){var data={};fields.forEach(function(field){data[field.id]=field.value;});return data;}
+function format(){var lines=[title,""];fields.forEach(function(field){var label=document.querySelector('label[for="'+field.id+'"]');lines.push(label.textContent);lines.push(field.value.trim()||"לא נענה");lines.push("");});return lines.join("\n");}
+function refresh(){plain.value=format();}
+function save(show){try{localStorage.setItem(key,JSON.stringify(values()));if(show)notify(storageStatus,"הטיוטה נשמרה בדפדפן הזה, במכשיר הזה.",false);}catch(error){storageBlocked();}}
+function restore(){var restored=false;try{var raw=localStorage.getItem(key);if(raw){try{var parsed=JSON.parse(raw);if(parsed&&typeof parsed==="object"&&!Array.isArray(parsed))draft=parsed;}catch(error){draft={};}}fields.forEach(function(field){if(Object.prototype.hasOwnProperty.call(draft,field.id)&&typeof draft[field.id]==="string"){field.value=draft[field.id];if(field.value)restored=true;}});var probe=key+"-check";localStorage.setItem(probe,"1");localStorage.removeItem(probe);if(restored)notify(storageStatus,"נמצאה טיוטה שנשמרה במכשיר הזה. אפשר להמשיך מהמקום שבו עצרת.",false);else notify(storageStatus,"הטיוטה תישמר אוטומטית במכשיר הזה, בדפדפן שבו פתחת את העמוד.",false);}catch(error){storageBlocked();}}
+function downloadMessage(text,warning){downloadStatuses.forEach(function(node){notify(node,text,warning);});}
+function download(){refresh();try{if(!("download" in document.createElement("a"))||typeof Blob!=="function"||typeof URL.createObjectURL!=="function")throw new Error("downloads unavailable");var blob=new Blob(["\ufeff",format()],{type:"text/plain;charset=utf-8"});var url=URL.createObjectURL(blob);var link=document.createElement("a");link.href=url;link.download=filename;link.style.display="none";document.body.appendChild(link);link.click();link.remove();setTimeout(function(){URL.revokeObjectURL(url);},30000);downloadMessage("ניסינו לפתוח הורדה. אם הקובץ לא ירד, אפשר להעתיק את התשובות למטה. הקובץ לא נשלח למני אוטומטית.",false);}catch(error){downloadMessage("לא ניתן לפתוח הורדה כאן. אפשר להעתיק את התשובות למטה.",true);fallback.open=true;}}
+function selectText(){fallback.open=true;plain.focus();plain.select();plain.setSelectionRange(0,plain.value.length);}
+function copy(){refresh();if(navigator.clipboard&&typeof navigator.clipboard.writeText==="function"){navigator.clipboard.writeText(plain.value).then(function(){notify(copyStatus,"התשובות הועתקו. אפשר להדביק אותן בהודעה ולשלוח למני.",false);},function(){selectText();notify(copyStatus,"ההעתקה לא הצליחה. הטקסט מסומן כאן; אפשר להעתיק אותו ולהעביר למני.",true);});}else{selectText();notify(copyStatus,"ההעתקה האוטומטית אינה זמינה כאן. הטקסט מסומן; אפשר להעתיק אותו ולהעביר למני.",true);}}
+restore();refresh();
+fields.forEach(function(field){field.addEventListener("input",function(){refresh();save(true);});});
+Array.prototype.forEach.call(document.querySelectorAll(".save"),function(button){button.addEventListener("click",download);});
+copyButton.addEventListener("click",copy);
+window.addEventListener("pagehide",function(){save(false);});
+document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")save(false);});
+})();
+</script>
+</body>
+</html>
