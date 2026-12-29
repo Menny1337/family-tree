@@ -1,0 +1,1627 @@
+0 HEAD
+1 SOUR FamilyResearch
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 SUBM @U1@
+0 @U1@ SUBM
+1 NAME Menny Mezamer-Tov
+0 @I1@ INDI
+1 NAME Menny /Mezamer-Tov/
+1 SEX M
+1 FAMC @F1@
+1 NOTE מני מזמר־טוב
+2 CONT מכאן אפשר לעקוב אחר שני ענפי המשפחה.
+1 SOUR @S1@
+0 @I2@ INDI
+1 NAME Yohanan /Mezamer-Tov/
+1 SEX M
+1 FAMS @F1@
+1 FAMC @F2@
+1 NOTE יוחנן מזמר־טוב
+2 CONT אבא של מני · בנם של מנשה ויונה.
+1 SOUR @S1@
+0 @I3@ INDI
+1 NAME Colette /Boudjenah/
+1 SEX F
+1 FAMS @F1@
+1 FAMC @F3@
+1 NOTE קולט בודג׳נח
+2 CONT אמא של מני · בתם של אנרי ורנה רבקה.
+1 SOUR @S1@
+0 @I4@ INDI
+1 NAME Menashe /Mezamer-Tov/
+1 SEX M
+1 BIRT
+2 DATE SEP 1928
+2 SOUR @S2@
+1 DEAT
+2 DATE 2 NOV 1981
+2 PLAC Petah Tikva, Israel
+2 SOUR @S26@
+1 BURI
+2 DATE 2 NOV 1981
+2 PLAC Segula, Petah Tikva, Israel
+2 SOUR @S27@
+1 FAMS @F2@
+1 FAMC @F4@
+1 NOTE מנשה מזמר־טוב
+2 CONT נולד בעיראק (מאומת גם ברישום הנישואין: ״עיראק — ת״א״ וגם בדרכון העיראקי מבגדאד, מרץ 1933). נישא
+2 CONC  לחממה ערבה בנישואין פרטיים בתל אביב בשנת תשט״ו (1954–1955; מודעות אישור באוקטובר 1955, תיק 401
+2 CONC /תשט״ז). השם המסורתי המשוער זמרתות / זמברטוט (زنبرطوط) מתועד למשפחות עיראקיות מקבילות, אך טרם א
+2 CONC ותר רישום 1933–1936 המחבר ישירות בינו לבין יוחנן בן אליהו. נפטר ב־2 בנובמבר 1981 ונקבר בסגולה.
+1 SOUR @S2@
+1 SOUR @S26@
+1 SOUR @S27@
+1 SOUR @S3@
+1 SOUR @S36@
+1 SOUR @S61@
+1 SOUR @S45@
+1 SOUR @S41@
+1 SOUR @S47@
+0 @I5@ INDI
+1 NAME Yona Hamama /Ahrava/
+1 NAME יונה /בבליסקי/
+1 SEX F
+1 BIRT
+2 DATE AUG 1938
+2 PLAC Yemen
+2 SOUR @S2@
+1 DEAT
+2 DATE 4 JAN 2020
+2 SOUR @S28@
+1 BURI
+2 PLAC Yarkon, Israel
+2 SOUR @S28@
+1 FAMS @F2@
+1 FAMC @F5@
+1 NOTE יונה חממה ערבה
+2 CONT נולדה בתימן ועלתה ב״מרבד הקסמים״ בספטמבר 1949 (רשומת JDC B/56, עמ׳ 108, 13 בספטמבר 1949: Hamama
+2 CONC  Hassan, גיל 10). נישאה למנשה מזמר־טוב בנישואין פרטיים בתל אביב בשנת תשט״ו (1954–1955; אישור בא
+2 CONC וקטובר 1955, תיק 401/תשט״ז). על מצבתה בירקון מופיעה בשם יונה בבליסקי, בת יפת ומרים. שינוי השם ה
+2 CONC פרטי (חממה ← יונה) מאומת בסריקת ילקוט הפרסומים 1887 (7.1.1973, פתח תקווה). נפטרה ב־4 בינואר 2020.
+1 SOUR @S2@
+1 SOUR @S28@
+1 SOUR @S3@
+1 SOUR @S41@
+1 SOUR @S42@
+1 SOUR @S47@
+1 SOUR @S55@
+0 @I6@ INDI
+1 NAME Henri Yitzhak /Boudjenah/
+1 SEX M
+1 BIRT
+2 DATE 12 JUL 1927
+2 PLAC Nabeul, Tunisia
+2 SOUR @S29@
+1 DEAT
+2 DATE 14 AUG 1991
+2 PLAC Lège-Cap-Ferret, Gironde, France
+2 SOUR @S29@
+1 FAMS @F3@
+1 FAMC @F10@
+1 NOTE אנרי (יצחק) בודג׳נח
+2 CONT Henri Yitzhak Boudjenah
+2 CONT נולד ב־12 ביולי 1927 בנאבל שבתוניסיה. בנם של כמוס ורשל (כהן בולקיה) בודג׳נה. נפטר ב־14 באוגוסט 
+2 CONC 1991 בלז׳־קאפ־פרה שבצרפת. רישום פטירה מספר 51.
+1 SOUR @S1@
+1 SOUR @S29@
+1 SOUR @S30@
+1 SOUR @S64@
+1 SOUR @S3@
+1 SOUR @S4@
+1 SOUR @S65@
+0 @I7@ INDI
+1 NAME Renee Rebecca /Bouhnik/
+1 SEX F
+1 BIRT
+2 PLAC Sfax, Tunisia
+2 SOUR @S3@
+1 FAMS @F3@
+1 NOTE רנה רבקה בוחניק
+2 CONT Renee Rebecca Bouhnik
+2 CONT סבתא מצד אמא. מני אישר שנולדה בספקס שבתוניסיה (Sfax, Tunisia). אחיה הוא ניסים (רובר) בוחניק.
+1 SOUR @S1@
+1 SOUR @S2@
+1 SOUR @S3@
+1 SOUR @S67@
+0 @I8@ INDI
+1 NAME yochanan /mezamer-tov/
+1 SEX M
+1 DEAT
+2 DATE 16 NOV 1966
+2 SOUR @S31@
+1 BURI
+2 PLAC Holon, Israel
+2 SOUR @S31@
+1 FAMS @F4@
+1 FAMC @F6@
+1 NOTE יוחנן מזמר־טוב
+2 CONT אביו של מנשה ואליהו. קיבל דרכון עיראקי בבגדאד ב־25 במרץ 1933 (תקף לעיראק, סוריה, פלשתינה ועבר־ה
+2 CONC ירדן). רשום בבוחרי תל אביב בשם ״יוחנן מזמר טוב בן אליהו״ (IGRA: 1936, 1944, 1955 ו־1959). לא או
+2 CONC תר מסמך מנדטורי (1933–1936) המחבר אותו ישירות לשם זמברטוט. נפטר ב־16 בנובמבר 1966 בחולון. על המצבה: בן אליהו.
+1 SOUR @S1@
+1 SOUR @S26@
+1 SOUR @S31@
+1 SOUR @S32@
+1 SOUR @S36@
+1 SOUR @S41@
+1 SOUR @S37@
+0 @I9@ INDI
+1 NAME פרחה
+1 NAME פרחה /מזמר-טוב/
+1 SEX F
+1 DEAT
+2 DATE 12 APR 1985
+2 SOUR @S32@
+1 BURI
+2 PLAC Holon, Israel
+2 SOUR @S32@
+1 FAMS @F4@
+1 FAMC @F7@
+1 NOTE פרחה מזמר־טוב
+2 CONT אמם של מנשה ואליהו, ואחותה של נזימה מזמר־טוב. נפטרה ב־12 באפריל 1985 בחולון. הוריה: מנשה (לפי I
+2 CONC GRA 1936, 1944 ואינדקס הקבורה) וטופחה (חרוט על מצבותיהן של פרחה ונזימה).
+1 SOUR @S3@
+1 SOUR @S32@
+1 SOUR @S31@
+1 SOUR @S41@
+1 SOUR @S37@
+1 SOUR @S38@
+0 @I10@ INDI
+1 NAME נזימה /מזמר-טוב/
+1 NAME Nazima /Mezamer-Tov/
+1 SEX F
+1 DEAT
+2 DATE 6 AUG 1978
+2 SOUR @S38@
+1 BURI
+2 PLAC Holon, Israel
+2 SOUR @S38@
+1 FAMC @F7@
+1 NOTE נזימה מזמר־טוב
+2 CONT אחותה של פרחה מזמר־טוב לפי אישורו של מני. נפטרה בג׳ באב תשל״ח (6 באוגוסט 1978) ונקברה בחולון. על המצבה: ״בת טופחה״.
+1 SOUR @S3@
+1 SOUR @S38@
+1 SOUR @S32@
+0 @I11@ INDI
+1 NAME Yefet Hasan /Ahrava/
+1 NAME חסן /ערבה/
+1 SEX M
+1 BIRT
+2 DATE ABT 1900
+2 PLAC Yemen
+2 SOUR @S34@
+2 SOUR @S2@
+1 DEAT
+2 DATE 19 FEB 1993
+2 PLAC Petah Tikva, Israel
+2 SOUR @S33@
+1 BURI
+2 DATE 19 FEB 1993
+2 PLAC Segula, Petah Tikva, Israel
+2 SOUR @S34@
+1 FAMS @F5@
+1 FAMC @F8@
+1 NOTE חסן (יפת) ערבה
+2 CONT בעץ נכתב Yefet Hasan Ahrava. אותר בסריקת ״מרבד הקסמים״ מספטמבר 1949 (JDC B/56, עמ׳ 108, 13 בספט
+2 CONC מבר 1949: Hassan Nissim Arobo, גיל 50). נפטר ב־19 בפברואר 1993 ונקבר בסגולה; על המצבה: בן ר׳ נסים.
+1 SOUR @S2@
+1 SOUR @S33@
+1 SOUR @S34@
+1 SOUR @S28@
+1 SOUR @S42@
+0 @I12@ INDI
+1 NAME Miriam /Levy/
+1 NAME מרים /ערבה/
+1 SEX F
+1 BIRT
+2 DATE ABT 1917
+2 PLAC Yemen
+2 SOUR @S42@
+1 DEAT
+2 DATE 3 JAN 2008
+2 SOUR @S35@
+1 BURI
+2 PLAC Segula, Petah Tikva, Israel
+2 SOUR @S35@
+1 FAMS @F5@
+1 FAMC @F9@
+1 NOTE מרים לוי ערבה
+2 CONT בעץ נכתב Miriam Levy. אותרה בסריקת ״מרבד הקסמים״ מספטמבר 1949 (JDC B/56, עמ׳ 108: Miriam [Hassa
+2 CONC n מחוק] Yehia, גיל 32, ללא שם משפחה נוסף). נפטרה ב־3 בינואר 2008 ונקברה בסגולה. בתקריב המצבה חר
+2 CONC וט: ״מרים ערבה בת זהרה ויחיא [...] ז״ל״ (האותיות שאחרי יחיא שחוקות ולא ניתנות לאימות ודאי כ״טע[יי?]ני״).
+1 SOUR @S2@
+1 SOUR @S35@
+1 SOUR @S3@
+1 SOUR @S28@
+1 SOUR @S42@
+0 @I13@ INDI
+1 NAME אליהו
+1 SEX M
+1 FAMS @F6@
+1 NOTE אליהו
+2 CONT אביו של יוחנן לפי המצבה בחולון ורשימות הבוחרים של כנסת ישראל בתל אביב (1936, 1944).
+1 SOUR @S31@
+1 SOUR @S41@
+0 @I14@ INDI
+1 NAME מנשה
+1 SEX M
+1 FAMS @F7@
+1 NOTE מנשה
+2 CONT אביהן של פרחה ונזימה מזמר־טוב. נזכר כ״בת מנשה״ בפנקסי הבוחרים של IGRA (1936, 1944) ובאינדקס הקבורה של חולון.
+1 SOUR @S32@
+1 SOUR @S41@
+1 SOUR @S3@
+1 SOUR @S38@
+0 @I15@ INDI
+1 NAME טופחה
+1 SEX F
+1 FAMS @F7@
+1 NOTE טופחה
+2 CONT אמן של פרחה ונזימה מזמר־טוב. חרוט ״בת טופחה״ על שתי מצבותיהן בחולון.
+1 SOUR @S32@
+1 SOUR @S38@
+1 SOUR @S3@
+0 @I16@ INDI
+1 NAME נסים
+1 SEX M
+1 FAMS @F8@
+1 NOTE נסים
+2 CONT אביו של חסן (יפת) לפי המצבה בסגולה, JewishGen ורשימת ה־JDC (Hassan Nissim Arobo).
+1 SOUR @S33@
+1 SOUR @S34@
+1 SOUR @S42@
+0 @I17@ INDI
+1 NAME יחיא
+1 SEX M
+1 FAMS @F9@
+1 NOTE יחיא
+2 CONT אביה של מרים לפי מצבתה בסגולה ורשימת ה־JDC (Miriam Yehia). בתקריב המצבה האותיות שאחרי שמו שחוקות ואינן ניתנות לקריאה ודאית.
+1 SOUR @S35@
+1 SOUR @S3@
+1 SOUR @S42@
+0 @I18@ INDI
+1 NAME זהרה
+1 SEX F
+1 FAMS @F9@
+1 NOTE זהרה
+2 CONT אמה של מרים ערבה לפי הכיתוב על המצבה בסגולה: ״בת זהרה ויחיא [...] ז״ל״.
+1 SOUR @S35@
+0 @I19@ INDI
+1 NAME Kamous /Boudjenah/
+1 NAME כמוס /בודג׳נה/
+1 SEX M
+1 BIRT
+2 DATE ABT 1895
+2 SOUR @S4@
+1 DEAT
+2 DATE 10 FEB 1970
+2 PLAC Akko, Israel
+2 SOUR @S49@
+1 FAMS @F10@
+1 FAMC @F11@
+1 NOTE כמוס בודג׳נה
+2 CONT Kamous Boudjenah
+2 CONT בנם של סעידו בודג׳נה וחדרה שוואט. בעץ המשפחה המודפס רשום 1895 (ב־Geni: 1893). נפטר בעכו בד׳ אדר
+2 CONC  א׳ תש״ל (10 בפברואר 1970), מאומת בהודעת צו ירושה בהצפה (9.2.1971, בית הדין הרבני חיפה). אביהם של ששת האחים, בהם אנרי (יצחק).
+1 SOUR @S3@
+1 SOUR @S4@
+1 SOUR @S65@
+1 SOUR @S39@
+1 SOUR @S49@
+0 @I20@ INDI
+1 NAME Rachel /Cohen-Boulakia/
+1 NAME רשל /כהן בולקיה/
+1 SEX F
+1 BIRT
+2 DATE ABT 1900
+2 SOUR @S5@
+1 DEAT
+2 DATE ABT 1957
+2 PLAC Israel
+2 SOUR @S65@
+1 FAMS @F10@
+1 FAMC @F12@
+1 NOTE רשל כהן בולקיה
+2 CONT Rachel Cohen-Boulakia
+2 CONT אשתו של כמוס בודג׳נה ואמם של ששת האחים, ובתם של יוסף כהן בולקיה וגמרה מימה שממה. בעץ כהן־בולקיה
+2 CONC  המודפס מסומנת ״רשל כהן בולקיה 1900, אמא של יוסף״; בעץ בודג׳נה מופיעה 1901; ב־Geni מופיעה 1895–c.1957 (אחות למחצה של Georgette Nedjma Giami).
+1 SOUR @S3@
+1 SOUR @S4@
+1 SOUR @S5@
+1 SOUR @S65@
+1 SOUR @S39@
+1 SOUR @S64@
+0 @I21@ INDI
+1 NAME Joseph /Cohen-Boulakia/
+1 NAME יוסף /כהן בולקיה/
+1 SEX M
+1 BIRT
+2 DATE 1876
+2 SOUR @S5@
+1 FAMS @F12@
+1 FAMS @F13@
+1 FAMC @F14@
+1 NOTE יוסף כהן בולקיה
+2 CONT Joseph Cohen-Boulakia
+2 CONT אביהם של אנרי (1896), רשל (1900/1901) וששת האחים למחצה (1901–1915), לפי עץ המשפחה המודפס. נישא 
+2 CONC תחילה לגמרה מימה שממה, ולאחר מותה נישא לאחותה פורטונה שממה. בעצי Geneanet מופיע 1876–1917 (גיל 
+2 CONC 41, נישואין 7.10.1891). **ראיה חדשה:** בעלון אליאנס (אוקטובר–דצמבר 1922) מופיע Joseph COHEN BOU
+2 CONC LAKIA כחבר ועד בתוניס (בנפרד מ־Dr BOULAKIA), ובבורז׳ל (חלקת יסמינה, #5383) יש יוסף כהן בולקיה ש
+2 CONC נפטר ב־**5.4.1923** — מועמד הפטירה הבולט לבדיקה בפנקס העירוני N 19642!
+1 SOUR @S5@
+1 SOUR @S6@
+1 SOUR @S7@
+1 SOUR @S16@
+1 SOUR @S17@
+0 @I22@ INDI
+1 NAME Emma Mima Gamara /Scemama/
+1 NAME גמרה מימה /שממה/
+1 SEX F
+1 BIRT
+2 DATE 1875
+2 SOUR @S5@
+1 FAMS @F12@
+1 FAMC @F15@
+1 NOTE גמרה מימה שממה
+2 CONT Emma Mima Gamara Scemama
+2 CONT אשתו הראשונה של יוסף כהן בולקיה ואמם של אנרי ורשל. על העץ המודפס נכתב שנפטרה בהיריון שלישי לאחר
+2 CONC  שביקרה את אחותה שהתעוורה. **בדיקה ביקורתית (דצמבר 2026):** רוזין (Rosine, נולדה 29.7.1875 בבון
+2 CONC , Acte #329) נולדה לאותם הורים, אך נשארת זהות נפרדת עד שיימצא מסמך המקשר בין השמות. בנוסף, בתונ
+2 CONC יס קיים משק בית נפרד של מרדכי סממה ומאיסה קטן (גמרה 1880 — צעירה מדי ל־1891). פטירה מוצעת ב־1897 מתנגשת עם לידת רשל ב־1900/1901.
+1 SOUR @S5@
+1 SOUR @S6@
+1 SOUR @S8@
+1 SOUR @S11@
+1 SOUR @S19@
+0 @I23@ INDI
+1 NAME Fortuna /Scemama/
+1 NAME פורטונה /שממה/
+1 NAME Fortunee /Chemama/
+1 SEX F
+1 BIRT
+2 DATE 11 AUG 1877
+2 PLAC Bône (Annaba), Algeria
+2 SOUR @S10@
+1 FAMS @F13@
+1 FAMC @F15@
+1 NOTE פורטונה שממה
+2 CONT Fortuna (Fortunée) Scemama / Chemama
+2 CONT אחותה של גמרה מימה שממה ואשתו השנייה של יוסף כהן בולקיה. **אומתה בתעודת לידה אזרחית (ANOM Bône 
+2 CONC #378):** נולדה ב־**11 באוגוסט 1877 ב־05:00 בבוקר**, rue du 4 Septembre, Bône (אלג׳יריה), בתם של
+2 CONC  Mardoché Chemama (31, סוחר טבק) ו־Nedjma Chaouat (28). איתור אחיה **נסים אדמונד (1881–1965, קו
+2 CONC רבבואה)** מחזק מאוד את זיהוי משפחת בון על פני משפחת מאיסה קטן בתוניס. בבורז׳ל (חלקת יסמינה, #53
+2 CONC 89) מופיעה פורטונה שנפטרה ב־**4.9.1936** (מתחרה ב־1940 בעץ המקוון).
+1 SOUR @S5@
+1 SOUR @S6@
+1 SOUR @S7@
+1 SOUR @S8@
+1 SOUR @S10@
+1 SOUR @S15@
+1 SOUR @S17@
+1 SOUR @S19@
+0 @I24@ INDI
+1 NAME Isaac Gaigou /Cohen-Boulakia/
+1 NAME יצחק גאיגו /כהן בולקיה/
+1 SEX M
+1 BIRT
+2 DATE 1844
+2 PLAC Tunis, Tunisia
+2 SOUR @S6@
+1 DEAT
+2 DATE 21 JAN 1890
+2 PLAC Tunis, Tunisia
+2 SOUR @S6@
+1 FAMS @F14@
+1 FAMC @F16@
+1 NOTE יצחק (גאיגו) כהן בולקיה
+2 CONT Isaac Gaigou Cohen-Boulakia
+2 CONT דור 6 · מקור: עצי Geneanet (raphaelcn ו־poup0107). נולד ב־1844 בתוניס, סוחר (Négociant), נפטר ב
+2 CONC ־21 בינואר 1890 בתוניס (גיל 46). מצוטטת תעודת פטירה תוניס 1890 מס׳ 314 (הקישור הישן ב־genealoj.org מחזיר 404).
+1 SOUR @S6@
+1 SOUR @S7@
+0 @I25@ INDI
+1 NAME Rachel /Cattan/
+1 NAME רחל /קטן/
+1 SEX F
+1 BIRT
+2 DATE 1837
+2 SOUR @S9@
+1 FAMS @F14@
+1 FAMC @F17@
+1 NOTE רחל קטן
+2 CONT Rachel Cattan
+2 CONT דור 6 · מקור: עצי Geneanet (raphaelcn, ecmyty, jplesch, lestephsm, letevec). אשתו של יצחק (גאיג
+2 CONC ו) כהן בולקיה. בעצי ecmyty/jplesch נולדה ב־1837, נישאה ל־Boulakhia עם הילדים Chova/Choua, Joseph, David ו־Taïta (דורש אימות אזרחי).
+1 SOUR @S6@
+1 SOUR @S9@
+0 @I26@ INDI
+1 NAME Mardochee /Chemama/
+1 NAME מרדכי /שממה/
+1 SEX M
+1 BIRT
+2 DATE ABT 1846
+2 PLAC Bône (Annaba), Algeria
+2 SOUR @S10@
+1 DEAT
+2 DATE AFT 1908
+2 SOUR @S21@
+1 FAMS @F15@
+1 FAMC @F18@
+1 NOTE מרדכי שממה
+2 CONT Mardochée Chemama Semamah
+2 CONT דור 6 · **אומת בשישה רישומים אזרחיים בבון (1872–1881)!** חתימתו העברית/ערבית־יהודית ״מרדכי שמאמ
+2 CONC ה״ חוזרת על תעודות ילדיו: אברהם (1872, גיל 24, סוחר), שועא (1873, גיל 24, סוחר), רוזין (1875, ג
+2 CONC יל 27, סוחר), פורטונה (1877, גיל 31, סוחר טבק), פטירת אברהם חיים (1881, גיל 15 חודשים) ונסים אד
+2 CONC מונד (1881, גיל 36, סוחר טבק). בולו (2005) מחבר את הסוחר מבון ללידות שמעון (1888) ומשה (1890) ב
+2 CONC תוניס. מופיע בראש האבלים במודעת רחמונה שוואט (19.10.1898), ובפנקס הגיוס של שמעון (1908) רשום בתאלה ללא סימון פטירה.
+1 SOUR @S6@
+1 SOUR @S8@
+1 SOUR @S13@
+1 SOUR @S12@
+1 SOUR @S11@
+1 SOUR @S10@
+1 SOUR @S14@
+1 SOUR @S15@
+1 SOUR @S22@
+1 SOUR @S21@
+1 SOUR @S19@
+0 @I27@ INDI
+1 NAME Nedjma /Chaouat/
+1 NAME נג׳מה /שוואט/
+1 SEX F
+1 BIRT
+2 DATE ABT 1850
+2 SOUR @S10@
+1 DEAT
+2 DATE AFT 1908
+2 SOUR @S21@
+1 FAMS @F15@
+1 NOTE נג׳מה שוואט
+2 CONT Nedjma Chaouat
+2 CONT דור 6 · **אומתה בשישה רישומים אזרחיים בבון (1872–1881)!** אם אברהם (1872, גיל 18), שועא (1873, 
+2 CONC גיל 21), רוזין (1875, גיל 23), פורטונה (1877, גיל 28), אברהם חיים (1881) ונסים אדמונד (1881, גי
+2 CONC ל 32), וכן שמעון (1888) ומשה (1890) בתוניס לפי בולו (2005). הקריאה Nedjma חד־משמעית (אין בסיס ל
+2 CONC ־Refka). בפנקס הגיוס של שמעון (1908) רשומה בתאלה ללא סימון פטירה (אינו קובע תאריך פטירה סופי).
+1 SOUR @S6@
+1 SOUR @S8@
+1 SOUR @S13@
+1 SOUR @S12@
+1 SOUR @S11@
+1 SOUR @S10@
+1 SOUR @S14@
+1 SOUR @S15@
+1 SOUR @S21@
+1 SOUR @S19@
+0 @I28@ INDI
+1 NAME Judas Youda /Cohen-Boulakia/
+1 NAME יהודה /כהן בולקיה/
+1 SEX M
+1 BIRT
+2 DATE ABT 1815
+2 PLAC Tunisia
+2 SOUR @S6@
+1 FAMS @F16@
+1 FAMC @F19@
+1 NOTE יהודה (יודא) כהן בולקיה
+2 CONT Judas Youda Cohen-Boulakia
+2 CONT דור 7 · מקור: עץ Geneanet (raphaelcn). נולד סביב 1815 בתוניסיה. אחיו David Cohen-Boulakia (1815..1818–1898) מצוין בארכיונים כ־protégé français (מוגן צרפתי).
+1 SOUR @S6@
+0 @I29@ INDI
+1 NAME Gammara /Sitbon/
+1 NAME גמרה /סיטבון/
+1 SEX F
+1 FAMS @F16@
+1 NOTE גמרה סיטבון
+2 CONT Gammara Sitbon
+2 CONT דור 7 · מקור: עץ Geneanet (raphaelcn). אשתו של יהודה (יודא) כהן בולקיה ואמו של יצחק (גאיגו). ככל הנראה על שמה השם ״גמרה״ במשפחה.
+1 SOUR @S6@
+0 @I30@ INDI
+1 NAME Salomon /Cattan/
+1 NAME שלמה /קטן/
+1 SEX M
+1 BIRT
+2 DATE ABT 1810
+2 PLAC Tunis, Tunisia
+2 SOUR @S9@
+1 DEAT
+2 DATE JUN 1850
+2 PLAC Tunis, Tunisia
+2 SOUR @S9@
+1 FAMS @F17@
+1 FAMC @F20@
+1 NOTE שלמה קטן
+2 CONT Salomon Cattan
+2 CONT דור 7 · מקור: עצי Geneanet (ecmyty, jplesch — עצי גולשים ללא תעודה אזרחית). נולד סביב 1810 בתונ
+2 CONC יס (״à la maison CATTAN״), נפטר ביוני 1850 (י״ג בתמוז תר״י) בתוניס.
+1 SOUR @S9@
+0 @I31@ INDI
+1 NAME Simha /Chemla/
+1 NAME שמחה /שמלה/
+1 SEX F
+1 BIRT
+2 DATE ABT 1814
+2 PLAC Tunis, Tunisia
+2 SOUR @S9@
+1 FAMS @F17@
+1 FAMC @F21@
+1 NOTE שמחה שמלה
+2 CONT Simha Chemla
+2 CONT דור 7 · מקור: עצי Geneanet (ecmyty, jplesch — עצי גולשים ללא תעודה אזרחית). נולדה סביב 1814 בתוניס, אשתו של שלמה קטן.
+1 SOUR @S9@
+0 @I32@ INDI
+1 NAME Abraham /Chemama/
+1 NAME אברהם /שממה/
+1 NAME Caid Abraham /Scemama/
+1 SEX M
+1 BIRT
+2 DATE ABT 1805
+2 PLAC Tunis, Tunisia
+2 SOUR @S8@
+1 DEAT
+2 DATE BEF 1898
+2 PLAC Tunis, Tunisia
+2 SOUR @S22@
+1 FAMS @F18@
+1 FAMC @F22@
+1 NOTE הקאיד אברהם שממה
+2 CONT Caïd Abraham Chemama Samama Scemama
+2 CONT דור 7 · **אומת כבעלה של Rahmouna Chaouatte במודעת אבל ב־La Dépêche Tunisienne (19.10.1898):** ״
+2 CONC veuve du caïd Abraham Chemama״. בבולו (2005, עמ׳ 37) מדווחת פטירת בנו האפשרי יצחק באריאנה ב־188
+2 CONC 2, שבה האב אברהם כבר מוגדר כנפטר. מסמך נוטריוני מ־13.10.1882 מאותר לבדיקה במפתח CADN `254AN/67*` (כרכים `12*–13*`).
+1 SOUR @S8@
+1 SOUR @S22@
+1 SOUR @S23@
+1 SOUR @S19@
+0 @I33@ INDI
+1 NAME Ramona Rahmouna /Chaouat/
+1 NAME רחמונה /שוואט/
+1 SEX F
+1 BIRT
+2 DATE ABT 1803
+2 PLAC Tunis, Tunisia
+2 SOUR @S22@
+1 DEAT
+2 DATE 18 OCT 1898
+2 PLAC Tunis, Tunisia
+2 SOUR @S22@
+1 FAMS @F18@
+1 FAMC @F23@
+1 NOTE רחמונה שוואט
+2 CONT Ramona / Rahmouna Chaouat (Chaouatte)
+2 CONT דור 7 · **אומתה במודעת האבל הרשמית ב־La Dépêche Tunisienne (19.10.1898, עמ׳ 3).** נפטרה ב־18 בא
+2 CONC וקטובר 1898 בתוניס בגיל 95 (11, rue Zarkoun). אלמנת הקאיד אברהם שממה. בבולו (2005, עמ׳ 37) מופי
+2 CONC עה בפטירת יצחק (1882) בשם **״Rahmouna ben Abraham Chaouat״** — נתון המחזק את אברהם שוואט (מול פרג׳י) כמועמד הבולט לאביה, עד לעיון במקור `447QO/54/1`.
+1 SOUR @S8@
+1 SOUR @S22@
+1 SOUR @S19@
+0 @I34@ INDI
+1 NAME Choua Ichoua Yoschoua /Cohen-Boulakia/
+1 NAME ישועה /כהן בולקיה/
+1 SEX M
+1 BIRT
+2 DATE ABT 1780
+2 SOUR @S6@
+1 FAMS @F19@
+1 NOTE ישועה (שועא) כהן בולקיה
+2 CONT Choua Ichoua Yoschoua Cohen-Boulakia
+2 CONT דור 8 · מקור: עץ Geneanet (raphaelcn, מבוסס על Geni). אביהם של יהודה (יודא) ושל David Cohen-Boulakia (שהיה protégé français).
+1 SOUR @S6@
+0 @I35@ INDI
+1 NAME Semha /Cohen/
+1 NAME שמחה /כהן/
+1 SEX F
+1 BIRT
+2 DATE ABT 1790
+2 SOUR @S6@
+1 FAMS @F19@
+1 NOTE שמחה כהן
+2 CONT Semha Cohen
+2 CONT דור 8 · מקור: עץ Geneanet (raphaelcn, מבוסס על Geni). אשתו של ישועה (שועא) כהן בולקיה.
+1 SOUR @S6@
+0 @I36@ INDI
+1 NAME Moise /Cattan/
+1 NAME משה /קטן/
+1 SEX M
+1 BIRT
+2 DATE ABT 1785
+2 PLAC Tunis, Tunisia
+2 SOUR @S9@
+1 DEAT
+2 DATE ABT 1860
+2 PLAC Tunis, Tunisia
+2 SOUR @S9@
+1 FAMS @F20@
+1 FAMC @F24@
+1 NOTE משה קטן
+2 CONT Moise Cattan
+2 CONT דור 8 · מקור: עצי Geneanet (ecmyty, jplesch — עצי גולשים). נולד סביב 1785 בתוניס, נפטר סביב 1860 בתוניס.
+1 SOUR @S9@
+0 @I37@ INDI
+1 NAME Dora /Uzan/
+1 NAME דורה /אוזן/
+1 SEX F
+1 FAMS @F20@
+1 NOTE דורה אוזן
+2 CONT Dora Uzan
+2 CONT דור 8 · מקור: עצי Geneanet (ecmyty, jplesch — עצי גולשים). אשתו של משה קטן.
+1 SOUR @S9@
+0 @I38@ INDI
+1 NAME Isaac /Chemla/
+1 NAME יצחק /שמלה/
+1 SEX M
+1 DEAT
+2 DATE ABT 1826
+2 SOUR @S9@
+1 FAMS @F21@
+1 NOTE יצחק שמלה
+2 CONT Isaac Chemla
+2 CONT דור 8 · מקור: עצי Geneanet (ecmyty, jplesch — עצי גולשים). אביה של שמחה שמלה.
+1 SOUR @S9@
+0 @I39@ INDI
+1 NAME Hafsia /Fellous/
+1 NAME חפציה /פלוס/
+1 SEX F
+1 BIRT
+2 DATE ABT 1782
+2 SOUR @S9@
+1 DEAT
+2 DATE 1857
+2 PLAC Jerusalem
+2 SOUR @S9@
+1 FAMS @F21@
+1 NOTE חפציה פלוס
+2 CONT Hafsia Fellous
+2 CONT דור 8 · מקור: עצי Geneanet (ecmyty, jplesch — עצי גולשים). אשתו של יצחק שמלה. נפטרה ב־1857 בירושלים.
+1 SOUR @S9@
+0 @I40@ INDI
+1 NAME Isaac Hai /Chemama/
+1 NAME יצחק חי /שממה/
+1 SEX M
+1 BIRT
+2 DATE ABT 1780
+2 PLAC Tunis, Tunisia
+2 SOUR @S8@
+1 DEAT
+2 DATE 1833
+2 PLAC Sousse, Tunisia
+2 SOUR @S8@
+1 FAMS @F22@
+1 FAMC @F25@
+1 NOTE יצחק חי שממה
+2 CONT Isaac Haï Chemama Samama
+2 CONT דור 8 · השם המדויק **״יצחק חי שמאמא״** מתועד ישירות בספר קרנים / קרן הצבי (ליוורנו, 1825, דף ע״
+2 CONC א ע״א ופ״א ע״ב). השיוך שלו כאבי הקאיד אברהם ותאריכי 1780–1833 (סוסה) מגיעים מעצי גולשים ונשארים זמניים עד לאימות אזרחי.
+1 SOUR @S8@
+1 SOUR @S18@
+1 SOUR @S19@
+0 @I41@ INDI
+1 NAME Fredj Fragi /Chaouat/
+1 NAME פרג׳י /שוואט/
+1 SEX M
+1 BIRT
+2 DATE ABT 1785
+2 PLAC Tunis, Tunisia
+2 SOUR @S8@
+1 FAMS @F23@
+1 NOTE פרג׳י שוואט
+2 CONT Fredj Fragi Chaouat
+2 CONT דור 8 · ייחוס פתוח: מופיע בעצי dbarkat/gboulu כאבי רחמונה. **עדכון מחקר:** סקירת פטירת יצחק (18
+2 CONC 82) בבולו (2005, עמ׳ 37) כותבת ״Rahmouna ben Abraham Chaouat״ — ולכן **אברהם שוואט** מועדף כעת לבדיקה בפנקס הקונסולרי `447QO/54/1`.
+1 SOUR @S8@
+1 SOUR @S19@
+0 @I42@ INDI
+1 NAME Abraham /Cattan/
+1 NAME אברהם /קטן/
+1 SEX M
+1 FAMS @F24@
+1 NOTE אברהם קטן
+2 CONT Abraham Cattan
+2 CONT דור 9 · מקור: עצי Geneanet (ecmyty, jplesch — עצי גולשים). אביו של משה קטן.
+1 SOUR @S9@
+0 @I43@ INDI
+1 NAME Judas /Chemama/
+1 NAME יהודה /שממה/
+1 SEX M
+1 BIRT
+2 DATE ABT 1750
+2 PLAC Tunis, Tunisia
+2 SOUR @S8@
+1 DEAT
+2 DATE AFT 1815
+2 PLAC Tunis, Tunisia
+2 SOUR @S8@
+1 FAMS @F25@
+1 FAMC @F26@
+1 NOTE יהודה שממה
+2 CONT Judas Chemama Samama
+2 CONT דור 9 · מקור: עץ Geneanet (dbarkat) וספרות מחקר על משפחת חכמים ומדפיסים בתוניס. הקשר מיוסף אל י
+2 CONC הודה ומיהודה אל אבי הקאיד נשאר זמני (בספר קרנים 1825 מוזכר הבן שמואל, לא יהודה).
+1 SOUR @S8@
+1 SOUR @S18@
+0 @I44@ INDI
+1 NAME Joseph /Chemama/
+1 NAME רבי יוסף /שממה/
+1 SEX M
+1 BIRT
+2 DATE ABT 1715
+2 PLAC Tunis, Tunisia
+2 SOUR @S8@
+1 DEAT
+2 DATE BEF 1789
+2 PLAC Tunis, Tunisia
+2 SOUR @S8@
+1 FAMS @F26@
+1 NOTE רבי יוסף שממה
+2 CONT Rabbi Joseph Chemama Samama
+2 CONT דור 10 · מקור: ספר קרנים / קרן הצבי (ליוורנו, 1825, עמ׳ 5) מתעד את **״שמואל ב״ר אבי רבי יוסף שמ
+2 CONC אמא״** (השם רבי ככינוי כבוד). הקשר דרך יהודה אל הקאיד ותאריכי 1715–1789 מגיעים מעץ dbarkat ונשארים לבדיקה.
+1 SOUR @S8@
+1 SOUR @S18@
+0 @I45@ INDI
+1 NAME Henri /Cohen-Boulakia/
+1 NAME אנרי /כהן בולקיה/
+1 SEX M
+1 BIRT
+2 DATE 1896
+2 SOUR @S5@
+1 DEAT
+2 DATE ABT 1919
+2 SOUR @S5@
+1 FAMC @F12@
+1 NOTE אנרי כהן בולקיה
+2 CONT Henri Cohen-Boulakia
+2 CONT אחיה הבכור של רשל כהן בולקיה (בנם של יוסף וגמרה מימה). בעץ המשפחה המודפס מצוין: ״נהרג בגיל 23 ב
+2 CONC תאונת עבודה, עבד בחברת חשמל והתחשמל״ — ככל הנראה על שמו נקרא סבא אנרי (יצחק) בודג׳נח שנולד ב־19
+2 CONC 27! (ב־raphaelcn נרשם Henri Isaac, 1896–ca 1915, ללא מקור ראשוני.)
+1 SOUR @S5@
+1 SOUR @S6@
+0 @I46@ INDI
+1 NAME Georgette Nedjma /Cohen-Boulakia/
+1 NAME ג׳ורג׳ט נג׳מה /כהן בולקיה/
+1 NAME Georgette Nedjma /Giami/
+1 SEX F
+1 BIRT
+2 DATE 1901
+2 SOUR @S5@
+1 FAMC @F13@
+1 NOTE ג׳ורג׳ט (נג׳מה) כהן בולקיה
+2 CONT Georgette Nedjma Cohen-Boulakia (Giami)
+2 CONT בתם של יוסף כהן בולקיה ופורטונה שממה, ואחותה למחצה של רשל. בעץ המודפס מצוין ״אמא של אודט״ — התא
+2 CONC מה מדויקת ל־Georgette Nedjma Giami המופיעה ב־Geni. לא אותרו התאמות ב־INSEE או ב־gravez.me.
+1 SOUR @S5@
+1 SOUR @S65@
+0 @I47@ INDI
+1 NAME Raoul Mordechai /Cohen-Boulakia/
+1 NAME ראול מרדכי /כהן בולקיה/
+1 SEX M
+1 BIRT
+2 DATE 1903
+2 SOUR @S5@
+1 FAMC @F13@
+1 NOTE ראול (מרדכי) כהן בולקיה
+2 CONT Raoul Mordechai Cohen-Boulakia
+2 CONT בנם של יוסף כהן בולקיה ופורטונה שממה, לפי עץ המשפחה המודפס. לא אותרה התאמה חד־משמעית ב־INSEE.
+1 SOUR @S5@
+0 @I48@ INDI
+1 NAME Louise /Cohen-Boulakia/
+1 NAME לואיז /כהן בולקיה/
+1 SEX F
+1 BIRT
+2 DATE 1905
+2 SOUR @S5@
+1 FAMC @F13@
+1 NOTE לואיז כהן בולקיה
+2 CONT Louise Cohen-Boulakia
+2 CONT בתם של יוסף כהן בולקיה ופורטונה שממה, לפי עץ המשפחה המודפס (1905). בעצי Geneanet raphaelcn ו־po
+2 CONC up0107 מופיעים 1910–1992 (גיל 82); לא אותרה התאמה ב־INSEE.
+1 SOUR @S5@
+1 SOUR @S6@
+1 SOUR @S7@
+0 @I49@ INDI
+1 NAME Marguerite /Cohen-Boulakia/
+1 NAME מרגריט /כהן בולקיה/
+1 SEX F
+1 BIRT
+2 DATE 1910
+2 SOUR @S5@
+1 FAMC @F13@
+1 NOTE מרגריט כהן בולקיה
+2 CONT Marguerite Cohen-Boulakia
+2 CONT בתם של יוסף כהן בולקיה ופורטונה שממה, לפי עץ המשפחה המודפס. לא אותרה התאמה חד־משמעית ב־INSEE.
+1 SOUR @S5@
+0 @I50@ INDI
+1 NAME Lucien Fradji /Cohen-Boulakia/
+1 NAME לוסיאן פרג׳י /כהן בולקיה/
+1 SEX M
+1 BIRT
+2 DATE MAR 1913
+2 PLAC Tunis, Tunisia
+2 SOUR @S64@
+1 DEAT
+2 DATE 6 JAN 2015
+2 PLAC Frouzins, France
+2 SOUR @S64@
+1 FAMC @F13@
+1 NOTE לוסיאן (פרג׳י) כהן בולקיה
+2 CONT Lucien Fradji Cohen-Boulakia
+2 CONT בנם של יוסף כהן בולקיה ופורטונה שממה. אומת בהצלבה מלאה (העץ המודפס + raphaelcn + poup0107 + INS
+2 CONC EE): Lucien Boulakia, נולד במרץ 1913 בתוניס, נפטר ב־6 בינואר 2015 ב־Frouzins שבצרפת (רישום 2). 
+2 CONC אשתו Taita Reine Renee Nataf (INSEE: 17.4.1918 תוניסיה – 16.2.2011, Frouzins, רישום 13 — אותה עיר!).
+1 SOUR @S5@
+1 SOUR @S6@
+1 SOUR @S7@
+1 SOUR @S64@
+0 @I51@ INDI
+1 NAME Maurice Moshe /Cohen-Boulakia/
+1 NAME מוריס משה /כהן בולקיה/
+1 SEX M
+1 BIRT
+2 DATE NOV 1915
+2 PLAC Tunis, Tunisia
+2 SOUR @S64@
+1 DEAT
+2 DATE 11 JAN 2013
+2 PLAC Sarcelles, France
+2 SOUR @S64@
+1 FAMC @F13@
+1 NOTE מוריס (משה) כהן בולקיה
+2 CONT Maurice Moshe Cohen-Boulakia
+2 CONT בנם של יוסף כהן בולקיה ופורטונה שממה. אומת בהצלבה מלאה (העץ המודפס + raphaelcn + poup0107 + INS
+2 CONC EE): Maurice Boulakia, נולד בנובמבר 1915 בתוניס, נפטר ב־11 בינואר 2013 ב־Sarcelles שבצרפת (רישו
+2 CONC ם 21). אשתו Njaima Odette Chemama (INSEE: 18.6.1917 Béja, תוניסיה – 27.4.2018, Sarcelles, רישום 151) — בתו של נסים אדמונד שממה (1881 בון – 1965 קורבבואה).
+1 SOUR @S5@
+1 SOUR @S6@
+1 SOUR @S7@
+1 SOUR @S64@
+1 SOUR @S15@
+0 @I52@ INDI
+1 NAME Saido /Boudjenah/
+1 NAME סעידו /בודג׳נה/
+1 SEX M
+1 BIRT
+2 DATE 1860
+2 SOUR @S4@
+1 FAMS @F11@
+1 NOTE סעידו בודג׳נה
+2 CONT Saido Boudjenah
+2 CONT אביו של כמוס בודג׳נה וסבו של אנרי, לפי עץ המשפחה המודפס (1860). תעודת נישואין מבוג׳י (1874 מס׳ 
+2 CONC 5) מתעדת מועמד השוואה אפשרי בן נאבל — שלום בודג׳נח (יליד מאי 1845), בן יצחק ואסתר כהן ז״ל — אך 
+2 CONC אין שום ראיה המזהה את סעידו כאחיו (נשמר כהפניית מחקר בלבד).
+1 SOUR @S4@
+1 SOUR @S20@
+0 @I53@ INDI
+1 NAME Hadra /Chouat/
+1 NAME חדרה /שוואט/
+1 SEX F
+1 BIRT
+2 DATE 1860
+2 SOUR @S4@
+1 FAMS @F11@
+1 NOTE חדרה שוואט
+2 CONT Hadra Chouat (Chaouat)
+2 CONT אמו של כמוס בודג׳נה וסבתו של אנרי, לפי עץ המשפחה המודפס (1860). תואמת ל־Haddara ב־Geni. ב־INSEE אותרו 8 ילידי נאבל בשם Chouat/Chaouat (1906–1932).
+1 SOUR @S4@
+1 SOUR @S65@
+1 SOUR @S64@
+0 @I54@ INDI
+1 NAME אליהו /מזמר-טוב/
+1 NAME Eliyahu /Mezamer-Tov/
+1 SEX M
+1 BIRT
+2 DATE 1924
+2 SOUR @S37@
+1 DEAT
+2 DATE 30 JAN 1994
+2 SOUR @S37@
+1 BURI
+2 PLAC Holon, Israel
+2 SOUR @S37@
+1 FAMC @F4@
+1 NOTE אליהו מזמר־טוב
+2 CONT אחיו הבכור של מנשה. על המצבה בחולון: ״אליהו ב״ר יוחנן ופרחה, נפ׳ י״ח שבט תשנ״ד, 1924-1994״. ברי
+2 CONC שום הנישואין בהצפה (ספטמבר 1947): ״בגדד — ת״א״ (נישא למרים בת אברהם כהן). מופיע גם בבוחרי תל אב
+2 CONC יב (1944). גיל 9 במרץ 1933 — תואם לילד בתצלום הדרכון העיראקי.
+1 SOUR @S37@
+1 SOUR @S41@
+1 SOUR @S36@
+1 SOUR @S48@
+0 @I55@ INDI
+1 NAME מרגלית /מזמר-טוב/
+1 SEX F
+1 FAMC @F4@
+1 NOTE מרגלית מזמר־טוב
+2 CONT אחותם של מנשה ואליהו (אישור של אבא יוחנן). מופיעה ב״עתון מיוחד״ (דצמבר 1941) כ״מרגלית בת יוחנן 
+2 CONC זמרטוב״. פרטי לידה הושמטו עד שיוודא מעמד חיים/נפטרים.
+1 SOUR @S3@
+1 SOUR @S51@
+0 @I56@ INDI
+1 NAME מרים /מזמר-טוב/
+1 SEX F
+1 FAMC @F4@
+1 NOTE מרים מזמר־טוב
+2 CONT אחותם של מנשה ואליהו (אישור של אבא יוחנן). מופיעה במודעות נישואין בהצפה (נובמבר 1946 עם חיים בן
+2 CONC  אהרן ישעיהו; דצמבר 1960, ״עיראק — ת״א״). מועמדת להתאמה בילקוט הפרסומים (תל אביב, מזרחי ← מזמר 
+2 CONC טוב — טעון אימות זהות). פרטי לידה הושמטו עד שיוודא מעמד חיים/נפטרים.
+1 SOUR @S3@
+1 SOUR @S51@
+1 SOUR @S56@
+0 @I57@ INDI
+1 NAME רחל /מזמר-טוב/
+1 SEX F
+1 FAMC @F4@
+1 NOTE רחל מזמר־טוב
+2 CONT אחותם של מנשה ואליהו (אישור של אבא יוחנן). מופיעה במודעות נישואין בהצפה (מאי 1956, יוני 1960, ת
+2 CONC ל אביב). פרטי לידה הושמטו עד שיוודא מעמד חיים/נפטרים.
+1 SOUR @S3@
+1 SOUR @S51@
+0 @I58@ INDI
+1 NAME רות /מזמר-טוב/
+1 SEX F
+1 FAMC @F4@
+1 NOTE רות מזמר־טוב
+2 CONT אחותם של מנשה ואליהו (אישור של אבא יוחנן). מופיעה במודעת נישואין בהצפה (יוני 1959, תל אביב). פר
+2 CONC טי לידה הושמטו עד שיוודא מעמד חיים/נפטרים.
+1 SOUR @S3@
+1 SOUR @S51@
+0 @I59@ INDI
+1 NAME רחל /ערבה/
+1 SEX F
+1 FAMC @F5@
+1 NOTE רחל
+2 CONT אחותה של יונה חממה ערבה (אישור של מני; תואמת ל־Rohel Hassan ברשימת ה־JDC מספטמבר 1949).
+1 SOUR @S3@
+1 SOUR @S42@
+0 @I60@ INDI
+1 NAME רחמים /ערבה/
+1 SEX M
+1 FAMC @F5@
+1 NOTE רחמים ערבה
+2 CONT אחיה של יונה חממה ערבה (אישור של מני; מופיע כ־Rahamin Hassan ברשימת ה־JDC מספטמבר 1949).
+1 SOUR @S3@
+1 SOUR @S42@
+0 @I61@ INDI
+1 NAME אסתר /ערבה/
+1 SEX F
+1 FAMC @F5@
+1 NOTE אסתר
+2 CONT אחותה של יונה חממה ערבה (אישור של מני; תואמת ל־Ester Hassan ברשימת ה־JDC מספטמבר 1949).
+1 SOUR @S3@
+1 SOUR @S42@
+0 @I62@ INDI
+1 NAME מרגלית /ערבה/
+1 SEX F
+1 FAMC @F5@
+1 NOTE מרגלית
+2 CONT אחותה של יונה חממה ערבה לפי אישורו של מני (אינה מופיעה בשם זה ברשימת B/56 מספטמבר 1949).
+1 SOUR @S3@
+0 @I63@ INDI
+1 NAME Youssef Joseph /Boudjenah/
+1 NAME יוסף /בודג׳נח/
+1 SEX M
+1 BIRT
+2 DATE 3 APR 1919
+2 PLAC Nabeul, Tunisia
+2 SOUR @S40@
+1 DEAT
+2 DATE 27 MAR 2009
+2 PLAC Israel
+2 SOUR @S40@
+1 FAMC @F10@
+1 NOTE יוסף בודג׳נח
+2 CONT Youssef Joseph Boudjenah
+2 CONT אחיו הבכור של אנרי. נולד ב־3 באפריל 1919 בנאבל, נפטר ב־27 במרץ 2009 בישראל ונקבר בנוף הגליל (BillionGraves: fils de Rachel et Camus).
+1 SOUR @S4@
+1 SOUR @S40@
+1 SOUR @S64@
+1 SOUR @S65@
+0 @I64@ INDI
+1 NAME Raymond Masud /Boudjenah/
+1 NAME ריימונד /בוג׳נה/
+1 SEX M
+1 BIRT
+2 DATE 9 JAN 1922
+2 SOUR @S39@
+1 DEAT
+2 DATE 5 AUG 2013
+2 SOUR @S39@
+1 BURI
+2 PLAC Kfar Saba, Israel
+2 SOUR @S39@
+1 FAMC @F10@
+1 NOTE ריימונד (מסעוד) בודג׳נח
+2 CONT אחיו של אנרי. נולד ב־9 בינואר 1922 (ב־Yad Vashem: Raymond Masud Boudjnah, יליד 1922 נאבל, הורים
+2 CONC  Amos/Rakhel, שרד), נפטר ב־5 באוגוסט 2013 ונקבר בכפר סבא (פרדס החיים). על המצבה: ״ריימונד בוג׳נה בן רחל וחמוש ז״ל״.
+1 SOUR @S4@
+1 SOUR @S39@
+0 @I65@ INDI
+1 NAME Evelyne Gamra Hava /Boudjenah/
+1 NAME אבלין /בודג׳נח/
+1 SEX F
+1 FAMC @F10@
+1 NOTE אבלין (גמרה חוה) בודג׳נח
+2 CONT אחותו של אנרי לפי עץ המשפחה המודפס (פרטי לידה הושמטו עד שיוודא מעמד חיים/נפטרים).
+1 SOUR @S4@
+0 @I66@ INDI
+1 NAME Hadara Yvette Huguette /Boudjenah/
+1 NAME הוגט /בודג׳נח/
+1 SEX F
+1 BIRT
+2 DATE 17 MAR 1930
+2 PLAC Nabeul, Tunisia
+2 SOUR @S64@
+1 DEAT
+2 DATE 30 JUL 2022
+2 SOUR @S64@
+1 FAMC @F10@
+1 NOTE הוגט (איבט חדרה) בודג׳נח
+2 CONT Hadara Yvette Boudjenah
+2 CONT אחותו של אנרי. נולדה ב־17 במרץ 1930 בנאבל, נפטרה ב־30 ביולי 2022 (מאומת ב־INSEE).
+1 SOUR @S4@
+1 SOUR @S64@
+0 @I67@ INDI
+1 NAME Roland Mordechai /Boudjenah/
+1 NAME רולנד /בודג׳נח/
+1 SEX M
+1 FAMC @F10@
+1 NOTE רולנד (מרדכי) בודג׳נח
+2 CONT אחיו של אנרי לפי עץ המשפחה המודפס. הגיש בקשה לצו ירושה של אביו כמוס בוג׳נה בעכו (הצפה, 9.2.1971
+2 CONC ). התאמה אפשרית לפרסום נישואין בעכו (הצפה, פברואר 1957). פרטי לידה הושמטו עד שיוודא מעמד חיים/נפטרים.
+1 SOUR @S4@
+1 SOUR @S49@
+1 SOUR @S50@
+0 @I68@ INDI
+1 NAME Hadar /Mezamer-Tov/
+1 SEX F
+1 FAMC @F1@
+1 NOTE הדר מזמר־טוב
+2 CONT אחות של מני.
+1 SOUR @S1@
+0 @I69@ INDI
+1 NAME Einav /Mezamer-Tov/
+1 SEX F
+1 FAMC @F1@
+1 NOTE עינב מזמר־טוב
+2 CONT אחות של מני.
+1 SOUR @S1@
+0 @I70@ INDI
+1 NAME ניסים /בוחניק/
+1 NAME Nissim /Bouhnik/
+1 NAME Robert /Bouhnik/
+1 SEX M
+1 NOTE ניסים (רובר) בוחניק
+2 CONT אחיה של סבתא רנה רבקה בוחניק לפי עדותו של מני. עשוי להופיע גם בשם רובר / רוברט (Robert). ללא קישור להורים עד שיאומתו שמות ההורים.
+1 SOUR @S3@
+0 @F1@ FAM
+1 HUSB @I2@
+1 WIFE @I3@
+1 CHIL @I68@
+1 CHIL @I69@
+1 CHIL @I1@
+1 SOUR @S1@
+0 @F2@ FAM
+1 HUSB @I4@
+1 WIFE @I5@
+1 CHIL @I2@
+1 SOUR @S1@
+1 MARR
+2 DATE BET SEP 1954 AND SEP 1955
+2 PLAC Tel Aviv, Israel
+2 SOUR @S47@
+0 @F3@ FAM
+1 HUSB @I6@
+1 WIFE @I7@
+1 CHIL @I3@
+1 SOUR @S1@
+0 @F4@ FAM
+1 HUSB @I8@
+1 WIFE @I9@
+1 CHIL @I55@
+1 CHIL @I54@
+1 CHIL @I56@
+1 CHIL @I57@
+1 CHIL @I58@
+1 CHIL @I4@
+1 SOUR @S26@
+1 SOUR @S3@
+1 SOUR @S31@
+1 SOUR @S32@
+1 SOUR @S37@
+0 @F5@ FAM
+1 HUSB @I11@
+1 WIFE @I12@
+1 CHIL @I5@
+1 CHIL @I59@
+1 CHIL @I60@
+1 CHIL @I61@
+1 CHIL @I62@
+1 SOUR @S1@
+1 SOUR @S28@
+1 SOUR @S3@
+1 SOUR @S42@
+0 @F6@ FAM
+1 HUSB @I13@
+1 CHIL @I8@
+1 SOUR @S31@
+0 @F7@ FAM
+1 HUSB @I14@
+1 WIFE @I15@
+1 CHIL @I9@
+1 CHIL @I10@
+1 SOUR @S32@
+1 SOUR @S38@
+1 SOUR @S3@
+1 SOUR @S41@
+0 @F8@ FAM
+1 HUSB @I16@
+1 CHIL @I11@
+1 SOUR @S33@
+1 SOUR @S34@
+0 @F9@ FAM
+1 HUSB @I17@
+1 WIFE @I18@
+1 CHIL @I12@
+1 SOUR @S35@
+1 SOUR @S3@
+0 @F10@ FAM
+1 HUSB @I19@
+1 WIFE @I20@
+1 CHIL @I63@
+1 CHIL @I64@
+1 CHIL @I65@
+1 CHIL @I66@
+1 CHIL @I67@
+1 CHIL @I6@
+1 SOUR @S3@
+1 SOUR @S4@
+1 SOUR @S39@
+1 SOUR @S40@
+1 SOUR @S64@
+1 SOUR @S65@
+0 @F11@ FAM
+1 HUSB @I52@
+1 WIFE @I53@
+1 CHIL @I19@
+1 SOUR @S4@
+1 SOUR @S65@
+0 @F12@ FAM
+1 HUSB @I21@
+1 WIFE @I22@
+1 CHIL @I20@
+1 CHIL @I45@
+1 SOUR @S5@
+1 SOUR @S6@
+0 @F13@ FAM
+1 HUSB @I21@
+1 WIFE @I23@
+1 CHIL @I46@
+1 CHIL @I47@
+1 CHIL @I48@
+1 CHIL @I49@
+1 CHIL @I50@
+1 CHIL @I51@
+1 SOUR @S5@
+1 SOUR @S6@
+1 SOUR @S64@
+0 @F14@ FAM
+1 HUSB @I24@
+1 WIFE @I25@
+1 CHIL @I21@
+1 SOUR @S6@
+1 SOUR @S7@
+1 SOUR @S9@
+0 @F15@ FAM
+1 HUSB @I26@
+1 WIFE @I27@
+1 CHIL @I22@
+1 CHIL @I23@
+1 SOUR @S5@
+1 SOUR @S6@
+1 SOUR @S8@
+1 SOUR @S12@
+1 SOUR @S11@
+1 SOUR @S10@
+1 SOUR @S21@
+0 @F16@ FAM
+1 HUSB @I28@
+1 WIFE @I29@
+1 CHIL @I24@
+1 SOUR @S6@
+0 @F17@ FAM
+1 HUSB @I30@
+1 WIFE @I31@
+1 CHIL @I25@
+1 SOUR @S9@
+0 @F18@ FAM
+1 HUSB @I32@
+1 WIFE @I33@
+1 CHIL @I26@
+1 SOUR @S8@
+1 SOUR @S22@
+1 SOUR @S23@
+0 @F19@ FAM
+1 HUSB @I34@
+1 WIFE @I35@
+1 CHIL @I28@
+1 SOUR @S6@
+0 @F20@ FAM
+1 HUSB @I36@
+1 WIFE @I37@
+1 CHIL @I30@
+1 SOUR @S9@
+0 @F21@ FAM
+1 HUSB @I38@
+1 WIFE @I39@
+1 CHIL @I31@
+1 SOUR @S9@
+0 @F22@ FAM
+1 HUSB @I40@
+1 CHIL @I32@
+1 SOUR @S8@
+0 @F23@ FAM
+1 HUSB @I41@
+1 CHIL @I33@
+1 SOUR @S8@
+0 @F24@ FAM
+1 HUSB @I42@
+1 CHIL @I36@
+1 SOUR @S9@
+0 @F25@ FAM
+1 HUSB @I43@
+1 CHIL @I40@
+1 SOUR @S8@
+0 @F26@ FAM
+1 HUSB @I44@
+1 CHIL @I43@
+1 SOUR @S8@
+0 @S1@ SOUR
+1 TITL עץ המשפחה של מני ב־Ancestry
+1 PUBL https://www.ancestry.com/family-tree/tree/183508017/family
+1 NOTE הקשרים בין 12 האנשים בעץ המקורי נבדקו מול תצוגת המשפחה והפרופילים. לצפייה נדרשת גישה לחשבון.
+0 @S2@ SOUR
+1 TITL רשימת האנשים המלאה ב־Ancestry
+1 PUBL https://www.ancestry.com/family-tree/tree/183508017/listofallpeople
+1 NOTE שמות באנגלית, תאריכים ומקומות כפי שהוזנו בעץ. פרטי לידה של בני משפחה חיים הושמטו מהעותק המקומי.
+0 @S3@ SOUR
+1 TITL עדות משפחתית של מני (ואביו יוחנן), 28 בדצמבר 2026
+1 NOTE מני זיהה את יונה בבליסקי כסבתו, מרים ערבה כאמה, פרחה כאמו של מנשה, נזימה כאחות פרחה, רחל/רחמים/
+2 CONC אסתר/מרגלית כאחיה ואחיותיה של יונה, קאמוס ורחל כהורי אנרי בודג׳נח, ספקס כמקום לידת רנה רבקה, ונ
+2 CONC יסים (רובר) בוחניק כאחיה; ויוחנן אישר שמרגלית, מרים, רחל ורות היו אחיותיו של מנשה.
+0 @S4@ SOUR
+1 TITL עץ משפחת בודג׳נה מודפס (נמסר ממני, 28 בדצמבר 2026)
+1 NOTE שמור מקומית ב־work/family-docs/boudjenah-printed-tree.jpg. מציג שלושה דורות: סעידו בודג׳נה (186
+2 CONC 0) וחדרה שוואט (1860) ← כמוס בודג׳נה (1895) ורשל כהן בולקיה (1901) ← ששת ילדיהם (יוסף, ריימונד 
+2 CONC מסעוד, אבלין גמרה חוה, אנרי יצחק, הוגט איבט חדרה, רולנד מרדכי).
+0 @S5@ SOUR
+1 TITL עץ משפחת כהן בולקיה ושממה מודפס (נמסר ממני, 28 בדצמבר 2026)
+1 NOTE שמור מקומית ב־work/family-docs/cohen-boulakia-printed-tree.jpg. מציג את יוסף כהן בולקיה (1876) 
+2 CONC ושתי נשותיו האחיות: גמרה מימה שממה (1875) ← אנרי (1896–סביב 1919) ורשל כהן בולקיה (1900, ״אמא ש
+2 CONC ל יוסף״); ופורטונה שממה (1877) ← ששת האחים למחצה (ג׳ורג׳ט נג׳מה 1901, ראול מרדכי 1903, לואיז 19
+2 CONC 05, מרגריט 1910, לוסיאן פרג׳י 1913, מוריס משה 1915).
+0 @S6@ SOUR
+1 TITL עץ משפחה ב־Geneanet · raphaelcn (Raphaël CASTEL-NIZARD)
+1 PUBL https://gw.geneanet.org/raphaelcn?lang=en&n=cohen+boulakia&oc=1&p=joseph
+1 NOTE נשלפו כל הפרופילים הרלוונטיים בעץ (מבוסס ברובו על עצי MyHeritage/Geni + הפניות לתעודות אזרחיות 
+2 CONC ב־genealoj.org): Joseph (1876–1917), Emma Mima Gamara (1874–1897, נישאו 7.10.1891), Fortunée (1
+2 CONC 877–1940), Henri Isaac (1896–ca 1915), Louise (1910–1992), Lucien Fradji (1913–2015, נ׳ Taita R
+2 CONC eine Renee Nataf 1918–2011), Maurice Moise (1915–2013, נ׳ Njaima Odette Chemama 1917–2018), ודו
+2 CONC רות 7–9 עד ~1780 (כולל David Cohen-Boulakia 1815..1818–1898, protégé français). ״Rachel ca 1921 – Brownfield Texas 1948״ התבררה כשגיאת ייבוא של MyHeritage Smart Match.
+0 @S7@ SOUR
+1 TITL עץ משפחה ב־Geneanet · poup0107 (Eve GOZLAN)
+1 PUBL https://gw.geneanet.org/poup0107?lang=en&n=cohen+boulakia&p=joseph
+1 NOTE מאמת את Joseph (נפטר ~1917, בן Isaac Gaigou), אחיו Sauveur Choua (~1862–~1936), אחותו למחצה Sul
+2 CONC tana (Renée, נ׳ Saadani Félix Giami), Fortunée Chemama, Louise (1910–1992), Lucien (1913–2018), Maurice (1915–2013, נ׳ Odette Chemama). מבוסס על עדות משפחתית ועץ gustic שהוסר (404).
+0 @S8@ SOUR
+1 TITL עצי Geneanet · שממה/שואט (dbarkat, gboulu, samama, palbou)
+1 PUBL https://gw.geneanet.org/dbarkat?lang=en&n=chemama&oc=1&p=fortunee
+1 NOTE מתעדים את Fortunée Chemama (11.8.1877, Bône/Annaba, אלג׳יריה — Acte N° 378 ב־ANOM CAOMEC) ו־Ros
+2 CONC ine Chemama (29.7.1875 — Acte N° 329; לבדוק אם זהה ל־Gamara!), הוריהם Mardochée Chemama (~1845)
+2 CONC  ו־Nedjma Chaouat (~1850), וסביהם Caïd Abraham Chemama (~1805–לפני 1882; CADN 13.10.1882) ו־Ram
+2 CONC ona/Rahmouna Chaouat (נפטרה 18.10.1898, Dépêche Tunisienne), עד רבי יוסף שממה (~1715, דור 12!).
+0 @S9@ SOUR
+1 TITL עצי Geneanet · רחל קטן (ecmyty, jplesch, lestephsm, letevec)
+1 PUBL https://gw.geneanet.org/ecmyty?lang=en&n=cattan&p=rachel
+1 NOTE עצי גולשים המתעדים את Rachel Cattan (נולדה 1837), שנישאה ל־Boulakhia והילדים שלהם תואמים (Chova
+2 CONC /Choua, Joseph, David, Taïta) — דרכה דור 8–10: Salomon Cattan (~1810–1850) & Simha Chemla (~181
+2 CONC 4), Moise Cattan (~1785–~1860) & Dora Uzan, Isaac Chemla & Hafsia Fellous (~1782–1857 ירושלים), ו־Abraham Cattan.
+0 @S10@ SOUR
+1 TITL ANOM אלג׳יריה · תעודת לידה Bône 1877 מס׳ 378 (Fortunée Chemama)
+1 PUBL https://recherche-bases-anom.culture.gouv.fr/ark:/61561/c6c758c8d94dcd6e96565393a4269989
+1 NOTE מקור ראשוני סרוק (ETAT_CIVIL_ALGERIE_000482, דף 95): Fortunée Chemama נולדה ב־11 באוגוסט 1877 ב
+2 CONC ־05:00 בבוקר, rue du 4 Septembre, Bône. נרשמה ב־13.8.1877. הורים: Mardoché Chemama (31, סוחר טב
+2 CONC ק — חתום ״מרדכי שמאמה״) ו־Nedjma Chaouat (28). ללא הערות שוליים. זמין גם ב־Geneanet: archival-registers/view/326560/101.
+0 @S11@ SOUR
+1 TITL ANOM אלג׳יריה · תעודת לידה Bône 1875 מס׳ 329 (Rosine Chemama)
+1 PUBL https://recherche-bases-anom.culture.gouv.fr/ark:/61561/e1b791114cd8f9df2418d3f7bb4efbb5
+1 NOTE מקור ראשוני סרוק (ETAT_CIVIL_ALGERIE_000481, דף 83): Rosine Chemama נולדה ב־29 ביולי 1875 ב־10:
+2 CONC 00 בבוקר, rue du 4 Septembre, Bône. הורים: Mardochée Chemama (27, סוחר — חתום ״מרדכי שמאמה״) ו־
+2 CONC Nedjma Chaouat (23). ללא הערות שוליים; בדיקת 1874–1876 ב־Bône העלתה 0 לידות נוספות של ילדי מרדכי.
+0 @S12@ SOUR
+1 TITL ANOM אלג׳יריה · תעודת לידה Bône 1873 מס׳ 330 (Choua Chemama)
+1 PUBL https://recherche-bases-anom.culture.gouv.fr/ark:/61561/740f7df132c466ec1afb61a96d2b5ba6
+1 NOTE מקור ראשוני סרוק (ETAT_CIVIL_ALGERIE_000481, תמונה 237 — סריקת IIIF ישירה): Choua Chemama נולד 
+2 CONC ב־30 באוגוסט 1873 ב־21:00, rue de l'Arsenal, Bône. הורים: Mardochée Chemama (24, סוחר — חתום ״מרדכי שמאמה״) ו־Nedjma Chaouat (21).
+0 @S13@ SOUR
+1 TITL ANOM אלג׳יריה · תעודת לידה Bône 1872 מס׳ 22 (Abraham Semamah)
+1 PUBL https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/000481/DAFANCAOM02_ALGEC000481_0010.jpg/full/2000,/0/default.jpg
+1 NOTE מקור ראשוני סרוק (ETAT_CIVIL_ALGERIE_000481, תמונה 10): Abraham Semamah נולד ב־17 בינואר 1872 (
+2 CONC נרשם 18.1.1872), rue de la Surprise, Bône. הורים: Mardoché Semamah (24, סוחר — חתימה זהה ״מרדכי שמאמה״) ו־Nejma Chaouat (18). עד: הרב מרדכי אנקאווה (בן 37).
+0 @S14@ SOUR
+1 TITL ANOM אלג׳יריה · תעודת פטירה Bône 1881 מס׳ 39 (Abraham Haïm Chemama)
+1 PUBL https://recherche-bases-anom.culture.gouv.fr/ark:/61561/7c8d6a907d048321c536184509acdca3
+1 NOTE מקור ראשוני סרוק (ETAT_CIVIL_ALGERIE_000554, תמונה 327): Abraham Haïm Chemama נפטר ב־11 בינואר 
+2 CONC 1881 בגיל 15 חודשים (נולד ~אוקטובר 1879 — ילד שונה מאברהם יליד 1872!), rue du 4 Septembre, Bône. הורים: Mardochée Chemama (סוחר טבק) ו־Nedjma Chaouat.
+0 @S15@ SOUR
+1 TITL ANOM אלג׳יריה · תעודת לידה Bône 1881 מס׳ 469 (Nessim Edmond Chemama)
+1 PUBL https://recherche-bases-anom.culture.gouv.fr/ark:/61561/adbba928f138182cc7f13c6c0b97edfd
+1 NOTE מקור ראשוני סרוק (ETAT_CIVIL_ALGERIE_000482, תמונה 647): Nessim Edmond Chemama נולד ב־28 באוגוס
+2 CONC ט 1881, rue du 4 Septembre, Bône. הורים: Mardochée Chemama (36, סוחר טבק) ו־Nedjma Chaouat (32)
+2 CONC . הערת שוליים: נפטר בקורבבואה (Courbevoie, Seine) ב־31 במרץ 1965. מחזק את הקשר למשפחת בון (אבי אודט, אשת מוריס).
+0 @S16@ SOUR
+1 TITL אליאנס (AIU) · עלון בתי הספר בתוניס (אוקטובר–דצמבר 1922, עמ׳ 3)
+1 PUBL https://www.bibliotheque-numerique-aiu.org/viewer/alto/17552/3
+1 NOTE מקור מודפס עכשווי: Joseph COHEN BOULAKIA מופיע אחרון ברשימת חברי ועד השכלול של בתי הספר של אליא
+2 CONC נס בתוניס — בנפרד מ־Dr BOULAKIA המופיע שלוש שורות מעליו. אין ציון של שם אב, כתובת או גיל.
+0 @S17@ SOUR
+1 TITL בית העלמין היהודי בורז׳ל (Le Borgel, תוניס) · יוסף ופורטונה כהן בולקיה
+1 PUBL https://www.leborgel.org/search.php?query=BOULAKIA
+1 NOTE אינדקס הקבורה של בורז׳ל (חלקת יסמינה): כרטיס #5383 — Joseph COHEN BOULAKIA (נפטר 5.4.1923, מועמ
+2 CONC ד הפטירה הבולט המתיישב עם עלון אליאנס 1922); כרטיס #5389 — Fortunée COHEN BOULAKIA (נפטרה 4.9.1
+2 CONC 936, מתחרה בשנת 1940 בעץ המקוון). ללא גיל או שמות הורים באינדקס.
+0 @S18@ SOUR
+1 TITL ספר קרנים / קרן הצבי (ליוורנו, 1825) · דפוס עברי ראשוני
+1 PUBL https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_7410_5.pdf
+1 NOTE HebrewBooks 7410: בהקדמת המחבר (עמ׳ 5) מופיע ״שמואל ב״ר אבי רבי יוסף שמאמא״ — מאשר את יוסף כאבי
+2 CONC  שמואל (אך אינו מזכיר את יהודה). בנספח (דף ע״א ע״א ופ״א ע״ב) מוזכר ״יצחק חי שמאמא״ בברכת החיים.
+0 @S19@ SOUR
+1 TITL Gilles Boulu · Recherches sur les Scemama ou Samama de Tunis (2005)
+1 PUBL https://harissa.com/images/SCEMAMA.pdf#page=36
+1 NOTE סקירת פנקסים קונסולריים (עמ׳ 36–37): (1) מרדכי שממה תושב בון שוהה בתוניס עם נג׳מה שוואט (לידות 
+2 CONC שמעון 1888 ומשה 1890); (2) משק בית נפרד בתוניס: מרדכי סממה ומאיסה קטן (פורטונה 1877, גמרה 1880)
+2 CONC ; (3) פטירת יצחק בן אברהם שממה באריאנה (1882) המזכירה ״Rahmouna ben Abraham Chaouat״.
+0 @S20@ SOUR
+1 TITL ANOM אלג׳יריה · נישואין בוג׳י 1874 מס׳ 5 (Chaloum Boudjenah)
+1 PUBL https://recherche-bases-anom.culture.gouv.fr/ark:/61561/acc55265c5915bb4e601dbd55bdaacf2
+1 NOTE קבוצת השוואה נפרדת (לא ממוזגת לעץ!): Chaloum Boudjenah, יליד נאבל מאי 1845, בן יצחק בודג׳נח ואס
+2 CONC תר כהן ז״ל, נישא ללונה תמימה. מאומת גם בנישואי בנותיו אסתר (1895) וסולטנה (1898). אף מסמך אינו מזכיר את סעידו כאחיו.
+0 @S21@ SOUR
+1 TITL CADN נאנט · פנקס גיוס צבאי תוניס 1908 (8TU/2/4 מס׳ 174 · Simon Chemama)
+1 PUBL https://en.geneanet.org/archival-registers/view/2098767/314?individu_filter=41867422
+1 NOTE מקור צבאי ראשוני: Simon Chemama נולד ב־8 באפריל 1888 בתוניס (תיקון לאינדקס 04/08/1888), בן Mard
+2 CONC ochée ו־Chaouat Nedjma — שניהם בחיים וב־Thala שבתוניסיה בשנת 1908! (שולל את טענת עצי Geneanet ש
+2 CONC נג׳מה נפטרה לפני 1898.) שירת בגדוד הזואבים ה־4 ונפצע מכוויות קור במלחמת העולם ה־1.
+0 @S22@ SOUR
+1 TITL La Dépêche Tunisienne · מודעת אבל 19 באוקטובר 1898 (Mᵐᵉ Rahmouna Chaouatte)
+1 PUBL https://gallica.bnf.fr/ark:/12148/bpt6k579658s/f3.item.r=Rahmouna
+1 NOTE מקור עיתונות ראשוני (Numéro 3033, p.3, col.5): מודעת פטירתה של Mᵐᵉ Rahmouna CHAOUATTE, אלמנת הק
+2 CONC איד אברהם שממה (veuve du caïd Abraham Chemama), שנפטרה ב־18 באוקטובר 1898 בגיל 95 (11, rue Zark
+2 CONC oun, תוניס). המודעה פותחת ב־״Monsieur Mardochée Chemama et ses enfants״ ומציינת במפורש את משפחות Chaouatte, Scemama, Sfez, Giami, Cohen-Boulakia, Ben Attar, Tubiana!
+0 @S23@ SOUR
+1 TITL CADN נאנט ותוניס · מספרי מדף מדויקים לרישומים עירוניים, קונסולריים ונוטריוניים
+1 PUBL https://archivesdiplomatiques.diplomatie.gouv.fr/media/b8590652-3e17-4d2f-a008-f1126273406d.pdf#page=3
+1 NOTE מפתח נוטריוני 254AN/67* (אלפביתי, 1833–1910) לאיתור מסמך 13.10.1882 בכרכים 12*–13*; מיקרופילמים
+2 CONC  עירוניים בתוניס: N 19642 / 447QO/56/101 (פטירת יוסף, 1917/1923), P 15929 (פטירת יצחק גאיגו 189
+2 CONC 0 מס׳ 314), P 15930 (נישואין 1891 מס׳ 270), N 19613 ו־N 19629 (לוסיאן ומוריס); קונסולרי 447QO/54/1 (פטירת יצחק בן אברהם 1882).
+0 @S24@ SOUR
+1 TITL מפתח שמות: המוגנים היהודים בקונסוליית צרפת בתוניס (1830–1913) · CGJ
+1 PUBL https://www.genealoj.org/en/becane/proteges
+1 NOTE ספרם של Nedjar & Samama (Cercle de Généalogie Juive) כולל במפתח השמות את BOUDJENAH, BOUHNIK, CH
+2 CONC AOUAT/CHOUAT, COHEN BOULAKIA ו־DJAMI (וריאנט אפשרי ל־Giami). מבוסס על תיקי CADN בנאנט (10–12 אלף איש).
+0 @S25@ SOUR
+1 TITL מחקר קהילת יהודי נאבל · ויקטור חיון (Harissa)
+1 PUBL https://harissa.com/news-wp/genealogie-onomastique-et-migrations-le-cas-de-la-communaute-juive-de-nabeul-victor-hayoun/
+1 NOTE מונה את Boujnah ו־Chaouat כמשפחות נאבל וותיקות (ללא Boulakia או Bouhnik ברשימת נאבל). עבודת הדו
+2 CONC קטורט המלאה (פריז 8, 2006) והספר Juifs de Nabeul (2012) שמורים בספריית AIU.
+0 @S26@ SOUR
+1 TITL מצבת מנשה מזמר־טוב, סגולה
+1 PUBL https://gravez.me/deceased/BC3EEE18-33E8-41AB-B6DE-C37AC9F2E9C4
+1 NOTE חלקה ח, שורה קמא, מקום 8. בתצלום כתוב ״מזמר־טוב״. באינדקס מופיע ״מזמור־טוב״.
+0 @S27@ SOUR
+1 TITL מנשה במאגר הקבורה של JewishGen
+1 PUBL https://www.ancestry.com/search/collections/1411/records/20180
+1 NOTE מספר רשומה 20180. התעתיק במאגר הוא Menashe Mizmor-tov. שם האב יוחנן.
+0 @S28@ SOUR
+1 TITL מצבת יונה בבליסקי, ירקון
+1 PUBL https://gravez.me/deceased/F77FE2A0-C910-4FED-8F5C-00CE14BB72B3
+1 NOTE חלקה ח8, שורה ד, מקום 4. בת יפת ומרים. השנים שעל האבן תואמות לעץ.
+0 @S29@ SOUR
+1 TITL קובץ הפטירות הרשמי לשנת 1991, צרפת · INSEE
+1 PUBL https://www.data.gouv.fr/fr/datasets/fichier-des-personnes-decedees/
+1 NOTE נבדקה השורה BOUDJENAH*HENRI בקובץ deces-1991.txt. תאריך לידה 19270712, עיר NABEUL, תאריך פטירה 19910814, קוד יישוב 33236, מספר רישום 51.
+0 @S30@ SOUR
+1 TITL אנרי בודג׳נח באינדקס הצרפתי של Ancestry
+1 PUBL https://www.ancestry.com/search/collections/62201/records/4952399
+1 NOTE תעתיק של אותו מקור ממשלתי. מספר הרשומה באתר הוא 4952399.
+0 @S31@ SOUR
+1 TITL מצבת יוחנן בן אליהו, בית העלמין הדרום בחולון
+1 PUBL https://gravez.me/deceased/2E9E68B0-0F5F-462B-B6FA-7B2E1412EA49
+1 NOTE גוש 3, אזור 1, שורה 25, מקום 8. בצד השני של אותה מצבה מופיעה פרחה.
+0 @S32@ SOUR
+1 TITL מצבת פרחה, בית העלמין הדרום בחולון
+1 PUBL https://gravez.me/deceased/0C539A30-22B9-4118-82EF-C716BAD58D2A
+1 NOTE גוש 3, אזור 1, שורה 25, מקום 7. על האבן: ״פרחה בת טופחה מזמר-[חתוך] כ״א ניסן תשמ״ה״. באינדקס וב־IGRA: ״בת מנשה״.
+0 @S33@ SOUR
+1 TITL מצבת חסן (יפת) ערבה, סגולה
+1 PUBL https://gravez.me/deceased/36368B10-D7B5-46DC-A802-3F74EAFDFFB5
+1 NOTE חלקה יא, שורה קיד, מקום 18. שני השמות מופיעים יחד על האבן ומיד מתחתיהם שם האב נסים.
+0 @S34@ SOUR
+1 TITL חסן ערבה במאגר הקבורה של JewishGen
+1 PUBL https://www.ancestry.com/search/collections/1411/records/11680
+1 NOTE מספר רשומה 11680. גיל הפטירה הרשום הוא 93. שנת הלידה משוערת בלבד.
+0 @S35@ SOUR
+1 TITL מצבת מרים ערבה, סגולה
+1 PUBL https://gravez.me/deceased/122675B0-2EFA-480D-8610-8A7A1C994BAF
+1 NOTE חלקה יג/ג, שורה ב, מקום 20. בבדיקת תקריב ×7 (work/gravestones/miriam-arava-segula.jpg): ״מרים ע
+2 CONC רבה בת זהרה ויחיא [...] ז״ל״ — האותיות שבין יחיא ל־ז״ל שחוקות ואינן ניתנות לאימות ודאי כ״טע[יי?]ני״. שם הבעל אינו מופיע על הלוח.
+0 @S36@ SOUR
+1 TITL דרכון ממלכת עיראק, בגדאד, 25 במרץ 1933
+1 NOTE עמודים 3–4 שמורים מקומית ב־work/passport-1933/. הונפק בבגדאד ב־25 במרץ 1933, תקף עד 25 במרץ 193
+2 CONC 4 לעיראק, סוריה, פלשתינה ועבר־הירדן. בעמוד 3 תצלום משפחתי של 2 הורים ו־4 ילדים.
+0 @S37@ SOUR
+1 TITL מצבת אליהו מזמר־טוב, בית העלמין הדרום בחולון
+1 PUBL https://gravez.me/deceased/7DAE3D98-C8A5-4007-8BC9-78978D9B0694
+1 NOTE גוש 8, אזור 7, שורה 30, מקום 33. על הלוח: ״אליהו ב״ר יוחנן ופרחה, נפ׳ י״ח שבט תשנ״ד, 1924-1994״.
+0 @S38@ SOUR
+1 TITL מצבת נזימה מזמר־טוב, בית העלמין הדרום בחולון
+1 PUBL https://gravez.me/deceased/2730BD99-78D8-4C2C-942A-21E0CD3962A1
+1 NOTE גוש 26, אזור 4, שורה 30, מקום 5. על האבן: ״נזימה מזמר טוב בת טופחה, ג׳ אב תשל״ח״ (6 באוגוסט 1978). מני אישר שהיא אחותה של פרחה.
+0 @S39@ SOUR
+1 TITL מצבת ריימונד (מסעוד) בוג׳נה, כפר סבא
+1 PUBL https://gravez.me/deceased/995B5D55-03AC-465F-92DD-B029686E59EF
+1 NOTE פרדס החיים, כפר סבא. בבדיקה חזותית של התצלום (work/gravestones/raymond-boudjenah-kfar-saba.jpg)
+2 CONC : ״ריימונד בוג׳נה בן רחל וחמוש ז״ל, 09.01.1922 - 05.08.2013״. התאמה מלאה לעץ המשפחה המודפס!
+0 @S40@ SOUR
+1 TITL אינדקס פטירה צרפתי · Youssef Joseph Boudjenah (1919–2009)
+1 PUBL https://www.acte-deces.fr/recherche-deces-famille-boudjenah
+1 NOTE נולד ב־3 באפריל 1919 בנאבל, נפטר ב־27 במרץ 2009 בישראל. התאמה מלאה ל״יוסף 1919״ בעץ המשפחה המודפס.
+0 @S41@ SOUR
+1 TITL אינדקס רשומות העמותה למחקר גנאלוגי בישראל (IGRA)
+1 PUBL https://genealogy.org.il/AID/
+1 NOTE פנקסי הבוחרים תל אביב: 1936, 1944, 1955 ו־1959 (יוחנן מזמר טוב בן אליהו; פרחה בת מנשה; אליהו בן
+2 CONC  יוחנן; 0 התאמות ליוחנן תחת זמברטוט או זמר־טוב). רמת גן: 1972 (יוסף ורות זמר טוב ← זמברטוט, תוא
+2 CONC ם י״פ 1842; הוסר אזכור שגוי קודם של ״אליהו יוסף״) ו־1977 (6 רשומות מאונדקסות זמרטוב/Zemerkov המ
+2 CONC מתינות לאימות סריקה). עולי עיראק 1951 (אפרים זמברטוט ומשפחתו); 1937 מושי ← זמרטוב (9 רשומות, ענף נפרד).
+0 @S42@ SOUR
+1 TITL רשימת עלייה ״מרבד הקסמים״ (תימן ← עדן ← ישראל), ספטמבר 1949 · JDC
+1 PUBL https://names.archives.jdc.org/#/document/list/1116355
+1 NOTE סריקת המקור שמורה ב־work/jdc-1949/JER44-52_ADEN_49Sep_108.pdf (Passenger List No. B/56, עמ׳ 108
+2 CONC , גיליון 255, מתוך רשימת 13 בספטמבר 1949 עמ׳ 105–108, Camp Hashed Aden). שורות 9–14 (מס׳ 6170–7
+2 CONC 6; שבעה מספרים מול שישה שמות — ללא הנחת נוסע שביעי; שדות מועד יציאה ויישוב מוצא ריקים): Hassan 
+2 CONC Nissim Arobo (גיל 50), Miriam [Hassan מחוק] Yehia (גיל 32, ללא שם משפחה נוסף), Hamama (10), Rohel (8), Rahamin (זכר, 5 — תיקון חזותי מהאינדקס Kahamin), Ester (2).
+0 @S43@ SOUR
+1 TITL רשימת עלייה ״מרבד הקסמים״, נובמבר 1949 · JDC
+1 PUBL https://names.archives.jdc.org/#/document/list/1231735
+1 NOTE קובץ JER44-52_ADEN_49Nov_70.pdf. מופיעים Yehia Nissim Araba, Hana Nissim Araba, Hamama Yehia Araba (קרובים אפשריים).
+0 @S44@ SOUR
+1 TITL מצבת יחיא (יחיאל) ב״ר נסים ערבה, סגולה
+1 PUBL https://gravez.me/deceased/EEC95722-273A-4890-B3BC-DEADC83C5A0E
+1 NOTE חלקה ט, שורה סח, מקום 25 (תקריב ×7 מראה ״יחיא ב״ר נסים ערבה״ — השם יחיאל הוא כינוי באינדקס). נפ
+2 CONC טר בגיל 94, כ״ג תמוז תשכ״ו (11 ביולי 1966). שם האם אינו חרוט וחלקה נפרדת מחסן — הקרבה המשפחתית נשארת פתוחה.
+0 @S45@ SOUR
+1 TITL אינדקס שמות המשפחה של יהודי בגדאד (1874–2001) · Avotaynu
+1 PUBL https://avotaynuonline.com/2020/08/baghdadi-consolidated-jewish-surnames-index-1874-2001/
+1 NOTE מתעד את שם המשפחה הבגדאדי Zambartut/Zanbartut.
+0 @S46@ SOUR
+1 TITL עיתונות יהודית היסטורית · JPress (הספרייה הלאומית)
+1 PUBL https://www.nli.org.il/he/newspapers/
+1 NOTE נשלפו ושמרו מקומית ב־work/jpress-articles.md: נישואי מנשה מזמר־טוב וחממה ערבה (אוקטובר 1955, הצ
+2 CONC פה), נישואי אליהו בן יוחנן מבגדאד (ספטמבר 1947, הצפה), מודעות נישואין של מרגלית (1941), מרים (1
+2 CONC 946/1960), רחל (1956/1960) ורות (1959), 14 כתבות ״זמברטוט״ (1953–2014, כולל ״סמירה זמר־טוב (זמב
+2 CONC רטוט) בת אפרים״ במרץ 1955 ושביתת דוד זמברטוט באשקלון 1957), והמשקיף 29.9.1946.
+0 @S47@ SOUR
+1 TITL הצפה (19–20 באוקטובר 1955) · אישור נישואי מנשה מזמר־טוב וחממה ערבה (תשט״ו)
+1 PUBL https://www.nli.org.il/he/newspapers/hzh/1955/10/20/01/article/45
+1 NOTE סריקת המקור, הרבנות הראשית לתל אביב־יפו, תיק 401/תשט״ז: בקשה לאישור נישואין פרטיים שנערכו בתל א
+2 CONC ביב בשנת תשט״ו (ספטמבר 1954 – ספטמבר 1955). אוקטובר 1955 הוא תאריך פרסום המודעות בלבד. מודעת 20
+2 CONC .10 מציינת את שני האבות (יוחנן וחסן) ואת המוצא עיראק/תימן (הצפה 19.10.1955: hzh/1955/10/19/01/article/51).
+0 @S48@ SOUR
+1 TITL הצפה (26 בספטמבר 1947) · נישואי אליהו בן יוחנן מזמר־טוב
+1 PUBL https://www.nli.org.il/he/newspapers/hzh/1947/09/26/01/article/39
+1 NOTE ״אליהו בן יוחנן מזמר־טוב — בגדד — ת״א״ ו״מרים בת אברהם כהן — ירושלים — ת״א״.
+0 @S49@ SOUR
+1 TITL הצפה (9 בפברואר 1971) · צו ירושה של כמוס בוג׳נה ז״ל (עכו)
+1 PUBL https://www.nli.org.il/he/newspapers/hzh/1971/02/09/01/article/76.4/
+1 NOTE בית הדין הרבני האזורי חיפה, תיק של״א/1479: ״בעניין ירושת המנוח כמוס בוג׳נה ז״ל שנפטר בעכו ביום 
+2 CONC ד׳ אדר א׳ תש״ל 10.2.70. המבקש: בנו: מרדכי־רולנד בוג׳נה״.
+0 @S50@ SOUR
+1 TITL הצפה (4 בפברואר 1957) · נישואי מרדכי בוג׳נה בעכו
+1 PUBL https://www.nli.org.il/he/newspapers/hzh/1957/02/04/01/article/44
+1 NOTE פרסום נישואין עכו: ״בוג׳נה מרדכי, עכו, טוניס; כהן סורי טונה [פורטונה], עכו, טוניס״.
+0 @S51@ SOUR
+1 TITL מודעות נישואין ודיווחים על בנות יוחנן מזמר־טוב (JPress, 1941–1960)
+1 PUBL https://www.nli.org.il/he/newspapers/hzh/1946/11/08/01/article/56
+1 NOTE מרגלית בת יוחנן זמרטוב (עתון מיוחד, 26.12.1941: itonmeyuhad/1941/12/26/01/article/5); מרים בת י
+2 CONC וחנן מזמר־טוב (הצפה, 8.11.1946 ו־11.12.1960, עיראק — ת״א); רחל מזמר טוב בת יוחנן (הצפה, 15.5.1956 ו־20.6.1960); רות מזמר טוב בת יוחנן (הצפה, 30.6.1959).
+0 @S52@ SOUR
+1 TITL ארכיון הסיפור העממי בישראל · אוניברסיטת חיפה
+1 PUBL https://haifa.primo.exlibrisgroup.com/nde/fulldisplay/alma9920539949602791/972HAI_MAIN:UHAI
+1 NOTE מתעד סיפורי פולקלור מבגדאד על ר׳ יצחק זמברטוט.
+0 @S53@ SOUR
+1 TITL רישום קבורה של דוד זמברטוט, קריית שאול
+1 PUBL https://gravez.me/deceased/A2C95010-8DC7-4F65-9E1A-BF21877EC874
+1 NOTE בן יעקב ולולו, נפטר בה׳ טבת תשט״ו (29 בדצמבר 1954), גוש 5 ילדים.
+0 @S54@ SOUR
+1 TITL ארכיון המדינה · בית תיאודורי, טלביה (1948)
+1 PUBL https://www.archives.gov.il/details/001rhm5
+1 NOTE תיק ג-1343/38 (מפקד תש״ח, 28.7.1948, עמ׳ 4 מתוך 17, ״בית הנוער ירושלים״): שורות 4–5 מזכירות תלמ
+2 CONC ידים במוסד ״זמר טוב ישי״ (בן 10) ו״זמר טוב שלמה״ (בן 12). ללא שמות הורים — לא מקושר למשפחה בתל אביב.
+0 @S55@ SOUR
+1 TITL ילקוט הפרסומים 1887 (7.1.1973, עמ׳ 836) · שינוי שם חממה ← יונה
+1 PUBL https://isragen.org.il/%d7%99%d7%9c%d7%a7%d7%95%d7%98-%d7%94%d7%a4%d7%a8%d7%a1%d7%95%d7%9e%d7%99%d7%9d-%d7%a9%d7%99%d7%a0%d7%95%d7%99%d7%99-%d7%a9%d7%9e%d7%95%d7%aa-1948-1979/
+1 NOTE סריקת מקור רשמית (מחוז המרכז, נפת פתח תקווה, רשימה מס׳ 11/71): ״מזמר טוב חממה״ ← ״מזמר טוב יונה
+2 CONC ״. מאמת באופן רשמי את שינוי השם הפרטי של סבתא יונה.
+0 @S56@ SOUR
+1 TITL ילקוט הפרסומים 886 (7.11.1961, עמ׳ 262) · מזרחי מרים ← מזמר טוב מרים
+1 PUBL https://isragen.org.il/%d7%99%d7%9c%d7%a7%d7%95%d7%98-%d7%94%d7%a4%d7%a8%d7%a1%d7%95%d7%9e%d7%99%d7%9d-%d7%a9%d7%99%d7%a0%d7%95%d7%99%d7%99-%d7%a9%d7%9e%d7%95%d7%aa-1948-1979/
+1 NOTE סריקת מקור רשמית (מחוז תל אביב, רשימה מס׳ 11/60 מיום 1.11.60 עד 30.11.60): ״מזרחי מרים״ ← ״מזמר
+2 CONC  טוב מרים״. חופף כרונולוגית למודעה בהצפה (11.12.1960); דורש אימות זהות מלא.
+0 @S57@ SOUR
+1 TITL ילקוט הפרסומים (1962–1974) · שינויי שם משפחות זמברטוט / זמברטוק
+1 PUBL https://isragen.org.il/%d7%99%d7%9c%d7%a7%d7%95%d7%98-%d7%94%d7%a4%d7%a8%d7%a1%d7%95%d7%9e%d7%99%d7%9d-%d7%a9%d7%99%d7%a0%d7%95%d7%99%d7%99-%d7%a9%d7%9e%d7%95%d7%aa-1948-1979/
+1 NOTE סריקות מקור רשמיות: י״פ 1665 (12.10.1970, עמ׳ 59, ת״א רשימה 9/69): 5 בני זמברטוט (יוסף, רחל, יצ
+2 CONC חק, שושנה, חנה) ← זמר־טוב; י״פ 1842 (30.7.1972, עמ׳ 2197, רמת גן רשימה 4/71): זמברטוט יוסף ורות
+2 CONC  ← זמר טוב; י״פ 939 (10.7.1962, עמ׳ 884, פ״ת): 6 בני זמברטוק ← יוסף; י״פ 2014 (4.6.1974, עמ׳ 15
+2 CONC 99, חיפה): זמברטוק ← זמר טוב. ללא קשר מוכח ליוחנן בן אליהו.
+0 @S58@ SOUR
+1 TITL ארכיון יהדות עיראק · IJA 3105 (בגדאד, 17 באוגוסט 1949, עמ׳ 231 שורה 313)
+1 PUBL https://www.ijarchive.org/s/iraqi-jewish-archive/item/6309
+1 NOTE סריקת מקור בפנקס חברה קדישא בגדאד (כ״ב באב תש״ט, עמ׳ מודפס 19 משמאל): הרישום ״جحلة يعقوب زنبرطو
+2 CONC ط״ מאמת את הכתיב הערבי زنبرطوط (Zanbartout). רשומה נפרדת שאינה משויכת ליוחנן.
+0 @S59@ SOUR
+1 TITL גמליאל · הנחשונים על כנפי נשרים מתימן (עמ׳ 29 · קהילת אמלוד / אמלוק)
+1 PUBL https://teman.org.il/en/content/14174
+1 NOTE קהילה 19 (בדפוס: אמלוד, מקוטלג: אמלוק, נפת בעדאן במחוז איב; מקור באוגדן שבארכיון מכון שלום לשבט
+2 CONC י ישורון בירושלים): מופיעים ״ניסים-ערבה״, ״ערבה-ניסים״ ו״(חסן)״. כיוון גאוגרפי ראשוני בלבד — הס
+2 CONC תייגות: רק 3 ילדים בגיל 0–10 בכל הקהילה (מ־20) מול 4 במשפחת חסן ב־JDC.
+0 @S60@ SOUR
+1 TITL עיל״ם · פלסטיין גאזט (1921–1948) וספר הנימולים קליר (פתח תקווה 1928–1940)
+1 PUBL https://isragen.org.il/research_homepage/
+1 NOTE מתעד את משפחת שמעון בן משה זמר טוב בפתח תקווה כבר מאוקטובר 1928 (לפני הדרכון העיראקי של יוחנן מ
+2 CONC ־1933) ואת 9 רשומות ZEMERTOV בפלסטיין גאזט (ב־IGRA: שינוי שם 1937 מושי ← זמרטוב). ענף נפרד — אין למזג עם יוחנן בן אליהו בתל אביב.
+0 @S61@ SOUR
+1 TITL הצעות מעץ אחר ב־Ancestry
+1 PUBL https://www.ancestry.com/hints/tree/183508017/hints
+1 NOTE בתצוגה המקדימה של העץ האחר מופיעה בגדאד כמקום הולדת מנשה. תואם לדרכון העיראקי (1933).
+0 @S62@ SOUR
+1 TITL מרשם האוכלוסין של עיריית Lège-Cap-Ferret
+1 PUBL https://www.ville-lege-capferret.fr/marker/etat-civil/
+1 NOTE אפשר לפנות לעירייה בבקשה להעתק מלא של רישום הפטירה (טיוטה ב־outputs/demande-acte-51.txt).
+0 @S63@ SOUR
+1 TITL מדריך שירות המדינה בצרפת לקבלת תעודת פטירה
+1 PUBL https://www.service-public.gouv.fr/particuliers/vosdroits/F1444
+1 NOTE העתק מלא עשוי לכלול את שמות ההורים.
+0 @S64@ SOUR
+1 TITL מאגר הפטירות הצרפתי הרשמי (matchID / INSEE)
+1 PUBL https://deces.matchid.io/
+1 NOTE 13 ילידי נאבל בשם Boudjenah/Boujenah/Boujnah (1913–1938), 8 ילידי נאבל בשם Chouat/Chaouat (1906
+2 CONC –1932), 7 רשומות מוקדמות Cohen-Boulakia בתוניס (1903–1910), 62 רשומות Bouhnik מתוניסיה (39 מספק
+2 CONC ס), ושתי התאמות מועמדות תואמות־שנה לילידי תוניס בשם Boulakia: Lucien (מרץ 1913 – 6 בינואר 2015,
+2 CONC  Frouzins) ו־Maurice (נובמבר 1915 – 11 בינואר 2013, Sarcelles) — ללא שמות הורים באינדקס.
+0 @S65@ SOUR
+1 TITL עץ משפחה · Kamous, Rachel, Haddara Boudjenah (Geni)
+1 PUBL https://www.geni.com/people/Henri-Boudjenah/6000000184857180871
+1 NOTE מציג את Kamous (1893–1970, בן Haddara ואח של Bechou Joseph), אשתו Rachel (1895–c.1957), וילדיהם Joseph (1919–2009) ו־Henri (1927–1991).
+0 @S66@ SOUR
+1 TITL Journal officiel (2010) ויד ושם · ציון (קלמנט) בודג׳נח מנאבל (1921–1943)
+1 PUBL https://www.lesmortsdanslescamps.com/pdf/2010/JO2010p21505-21508ALL.pdf#page=2
+1 NOTE הרשומה הרשמית בצו הצרפתי (Journal officiel, 8.12.2010, טקסט 48, עמ׳ 2): Sion Boudjenah, יליד 4.
+2 CONC 1.1921 בנאבל, נספה בסוביבור ב־28 במרץ 1943. ביד ושם (13695022) הוריו יהושע (סובר) בוג׳נח ופרטונה שיש — ענף נפרד מהוריו של אנרי (כמוס ורשל).
+0 @S67@ SOUR
+1 TITL הארכיון הדיפלומטי הצרפתי · ספקס (447QO/44–45)
+1 PUBL https://archivesdiplomatiques.diplomatie.gouv.fr/media/c981c0d8-6ae0-4943-866e-0c473551583f.pdf
+1 NOTE רישומי הקונסוליה בספקס מכסים את השנים 1882–1925 (ורישומי העירייה 1886–1925).
+0 @S68@ SOUR
+1 TITL כיוון עץ משפחה · Nessim Bouhnik מספקס (Geneanet)
+1 PUBL https://gw.geneanet.org/franmes?lang=en&n=bouhnik&p=nessim
+1 NOTE עץ יהודי ספקס: Nessim Bouhnik (בערך 1916), בן Albert Britou Bouhnik ו־Yakouta Mesrati. לא מוזכרת רנה רבקה — לא למזג בלי אימות.
+0 @S69@ SOUR
+1 TITL מצבת נסים בוחניק בן יצחק וקלימה, חולון
+1 PUBL https://gravez.me/deceased/CA10AF4E-C784-4510-86AA-3CA65F06634B
+1 NOTE 1951–2014, חולון. ללא אזכור של תוניסיה.
+0 @S70@ SOUR
+1 TITL מצבת נסים אבוחניק / אלבוחניק, קריית שאול
+1 PUBL https://gravez.me/deceased/FB427610-E675-4991-91F6-25D7C5E12C5F
+1 NOTE בן ברוך ופורטון, נפטר ב־26 ביולי 1956. ללא אזכור של תוניסיה.
+0 TRLR
