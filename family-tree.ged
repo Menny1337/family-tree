@@ -584,7 +584,9 @@
 2 CONC ר מבון ללידות שמעון (1888) ומשה (1890) בתוניס. מופיע בראש האבלים במודעת רחמונה שוואט (19.10.189
 2 CONC 8), ובפנקס הגיוס של שמעון (1908) רשום בתאלה ללא סימון פטירה. אברהם יליד 1872 נפטר במאי 1873. אב
 2 CONC רהם חיים, שנפטר בינואר 1881, היה ילד אחר. מרדכי חתום כעד בלידת אסתר וכדודה בפטירתה. ייתכן שהי
-2 CONC ה אחיו של פריג׳ה, אך לא ידוע מאיזה צד היה הדוד. הורי פריג׳ה לבדם אינם ההוכחה; מודעת 1884 מזכירה ישירות את הוריו של מרדכי.
+2 CONC ה אחיו של פריג׳ה, אך לא ידוע מאיזה צד היה הדוד. הורי פריג׳ה לבדם אינם ההוכחה; מודעת 1884 מזכיר
+2 CONC ה ישירות את הוריו של מרדכי. במפתח הארכיון הלאומי של צרפת (FRAN_IR_057402, BB/27/1244/2, חלק LEV
+2 CONC –MAR) אותרה רשומה ייעודית בשם MARDOCHÉE BEN ABRAHAM SCHEMAMA לתיק התאזרחות מן השנים 1848–1883.
 1 SOUR @S6@
 1 SOUR @S8@
 1 SOUR @S13@
@@ -601,12 +603,19 @@
 1 SOUR @S72@
 1 SOUR @S73@
 1 SOUR @S99@
+1 SOUR @S106@
 1 NOTE הקשר למקור טרם אומת — מרדכי כ״דוד״ של אסתר בת פריג׳ה
 2 CONT מראה מקום: ANOM, Bône, פטירת אסתר, 4.6.1883, מס׳ 235.
 2 CONT מה מתאים: מרדכי שממה מופיע כדודה של אסתר בת פריג׳ה ומהאנה; המקצוע והרחוב תואמים.
 2 CONT מה חסר או סותר: לא צוין אם הדוד הוא מצד האב, מצד האם או דרך נישואין. אין להסיק אחווה בין מרדכי לפריג׳ה.
 2 CONT שאלה לאימות: האם מסמך נוסף מציין אם מרדכי היה אחיו של פריג׳ה או קרוב דרך צד אחר?
 2 CONT מקור: https://recherche-bases-anom.culture.gouv.fr/ark:/61561/61ed7fe371c28d21308b4aa3139f1cf2
+1 NOTE הקשר למקור טרם אומת — תיק התאזרחות למרדכי בן אברהם שממה (1848–1883)
+2 CONT מראה מקום: Archives nationales (France), FRAN_IR_057402, BB/27/1244/2 (חלק LEV–MAR).
+2 CONT מה מתאים: האינדקס מציין במפורש MARDOCHÉE BEN ABRAHAM SCHEMAMA, הזהה לשם הפטרונימי שבמודעות בון ותוניס (1884, 1895, 1897).
+2 CONT מה חסר או סותר: טרם הוזמנו הכרטיסייה ותיק BB/11 המלא כדי לקרוא את תאריך הלידה ואת שמות האישה והוריה.
+2 CONT שאלה לאימות: מהו מספר תיק BB/11 בכרטיסייה BB/27/1244/2, והאם התיק מזכיר את נג׳מה שוואט ואת שמות הוריה?
+2 CONT מקור: https://francearchives.gouv.fr/fr/facomponent/834feabefd436fd3545f97748a49eb05dd008615
 0 @I27@ INDI
 1 NAME נג׳מה שוואט
 1 NAME Nedjma /Chaouat/
@@ -757,14 +766,16 @@
 1 SOUR @S72@
 1 SOUR @S100@
 1 SOUR @S99@
+1 SOUR @S107@
 1 NOTE הקשר למקור טרם אומת — רחמונה בצו 4192, 1873, מול מודעת 1884
-2 CONT מראה מקום: Bulletin des lois, 8.5.1873, צו 4192 §104, עמ׳ 1533; JOT 22.5.1884, מס׳ 71, עמ׳ 299.
+2 CONT מראה מקום: Bulletin des lois, 8.5.1873, צו 4192 §104, עמ׳ 1533; JOT 22.5.1884, מס׳ 71, עמ׳ 299; FranceArchives BB/27/1245/1 (PAQ–RAR).
 2 CONT מה מתאים: בצו נכתב Rahmonna-bent-Fridja-Chaouat, אלמנת אברהם שממה. מודעת 1884 מציינת ישירות שמרדכי הוא בן אברהם ורחמונה.
 2 CONT מה חסר או סותר: 1812 בצו סותר גיל 95 ב־1898 (סביב 1803); הקריאה המשנית אברהם שוואט נשמרת. שתי ה
 2 CONC הדפסות הן מקור אחד, והן אינן קובעות שהאישה בצו היא אם מרדכי.
 2 CONT שאלה לאימות: האם יש מסמך נוסף שמחבר את רחמונה אם מרדכי לצו או מפריד ביניהן, למשל לפי תאריך, בעל או בן?
 2 CONT מקור: https://gallica.bnf.fr/ark:/12148/bpt6k3078618r/f1563.item
 2 CONT מקור: https://gallica.bnf.fr/ark:/12148/bd6t5348384z/f3.item
+2 CONT מקור: https://francearchives.gouv.fr/fr/facomponent/1d9939bd86f39453ac84feceefd11688273a6bd5
 0 @I34@ INDI
 1 NAME ישועה (שועא) כהן בולקיה
 1 NAME Choua Ichoua Yoschoua /Cohen-Boulakia/
@@ -894,14 +905,16 @@
 1 SOUR @S8@
 1 SOUR @S19@
 1 SOUR @S100@
+1 SOUR @S107@
 1 NOTE הקשר למקור טרם אומת — רחמונה בצו 4192, 1873, מול מודעת 1884
-2 CONT מראה מקום: Bulletin des lois, 8.5.1873, צו 4192 §104, עמ׳ 1533; JOT 22.5.1884, מס׳ 71, עמ׳ 299.
+2 CONT מראה מקום: Bulletin des lois, 8.5.1873, צו 4192 §104, עמ׳ 1533; JOT 22.5.1884, מס׳ 71, עמ׳ 299; FranceArchives BB/27/1245/1 (PAQ–RAR).
 2 CONT מה מתאים: בצו נכתב Rahmonna-bent-Fridja-Chaouat, אלמנת אברהם שממה. מודעת 1884 מציינת ישירות שמרדכי הוא בן אברהם ורחמונה.
 2 CONT מה חסר או סותר: 1812 בצו סותר גיל 95 ב־1898 (סביב 1803); הקריאה המשנית אברהם שוואט נשמרת. שתי ה
 2 CONC הדפסות הן מקור אחד, והן אינן קובעות שהאישה בצו היא אם מרדכי.
 2 CONT שאלה לאימות: האם יש מסמך נוסף שמחבר את רחמונה אם מרדכי לצו או מפריד ביניהן, למשל לפי תאריך, בעל או בן?
 2 CONT מקור: https://gallica.bnf.fr/ark:/12148/bpt6k3078618r/f1563.item
 2 CONT מקור: https://gallica.bnf.fr/ark:/12148/bd6t5348384z/f3.item
+2 CONT מקור: https://francearchives.gouv.fr/fr/facomponent/1d9939bd86f39453ac84feceefd11688273a6bd5
 0 @I42@ INDI
 1 NAME אברהם קטן
 1 NAME Abraham /Cattan/
@@ -1060,23 +1073,26 @@
 1 NAME לוסיאן פרג׳י /כהן בולקיה/
 1 SEX M
 1 BIRT
-2 DATE MAR 1913
+2 DATE 3 MAR 1913
 2 PLAC Tunis, Tunisia
-2 SOUR @S64@
+2 SOUR @S103@
 1 DEAT
 2 DATE 6 JAN 2015
 2 PLAC Frouzins, France
 2 SOUR @S64@
 1 FAMC @F13@
+1 FAMS @F35@
 1 NOTE לוסיאן (פרג׳י) כהן בולקיה
 2 CONT Lucien Fradji Cohen-Boulakia
-2 CONT בנם של יוסף כהן בולקיה ופורטונה שממה. אומת בהצלבה מלאה (העץ המודפס + raphaelcn + poup0107 + INS
-2 CONC EE): Lucien Boulakia, נולד במרץ 1913 בתוניס, נפטר ב־6 בינואר 2015 ב־Frouzins שבצרפת (רישום 2)
-2 CONC . אשתו Taita Reine Renee Nataf (INSEE: 17.4.1918 תוניסיה – 16.2.2011, Frouzins, רישום 13 — אותה עיר!).
+2 CONT בנם של יוסף כהן בולקיה ופורטונה שממה. אומת בהצלבה מלאה בין מקור מדינתי ראשוני (JORT צו 85-180 מ
+2 CONC ־25.1.1985), העץ המודפס, עצי Geneanet ו־INSEE: Fradji Lucien fils de Joseph Boulakia, נולד ב־
+2 CONC 3 במרץ 1913 בתוניס, נפטר ב־6 בינואר 2015 ב־Frouzins שבצרפת (רישום 2, גיל 101). נישא לטאיטה רן ר
+2 CONC נה נתף (Taita Reine Renée Nataf, 1918–2011; מאומתת כאשתו בצו ה־JORT מ־1985 ונפטרה אף היא ב־Frouzins).
 1 SOUR @S5@
 1 SOUR @S6@
 1 SOUR @S7@
 1 SOUR @S64@
+1 SOUR @S103@
 0 @I51@ INDI
 1 NAME מוריס (משה) כהן בולקיה
 1 NAME Maurice Moshe /Cohen-Boulakia/
@@ -1091,11 +1107,12 @@
 2 PLAC Sarcelles, France
 2 SOUR @S64@
 1 FAMC @F13@
+1 FAMS @F36@
 1 NOTE מוריס (משה) כהן בולקיה
 2 CONT Maurice Moshe Cohen-Boulakia
 2 CONT בנם של יוסף כהן בולקיה ופורטונה שממה. אומת בהצלבה מלאה (העץ המודפס + raphaelcn + poup0107 + INS
 2 CONC EE): Maurice Boulakia, נולד בנובמבר 1915 בתוניס, נפטר ב־11 בינואר 2013 ב־Sarcelles שבצרפת (רישו
-2 CONC ם 21). אשתו Njaima Odette Chemama (INSEE: 18.6.1917 Béja, תוניסיה – 27.4.2018, Sarcelles, רישום 151) — בתו של נסים אדמונד שממה (1881 בון – 1965 קורבבואה).
+2 CONC ם 21, גיל 97). נישא לנג׳ימה אודט שממה (Njaima Odette Chemama, 1917–2018, נפטרה אף היא ב־Sarcelles).
 1 SOUR @S5@
 1 SOUR @S6@
 1 SOUR @S7@
@@ -1367,11 +1384,13 @@
 2 SOUR @S64@
 1 DEAT
 2 DATE 30 JUL 2022
+2 PLAC Israel
 2 SOUR @S64@
 1 FAMC @F10@
 1 NOTE הוגט (איבט חדרה) בודג׳נה
 2 CONT Hadara Yvette Boudjenah
-2 CONT אחותו של אנרי. נולדה ב־17 במרץ 1930 בנאבל, נפטרה ב־30 ביולי 2022 (מאומת ב־INSEE).
+2 CONT אחותו של אנרי. נולדה ב־17 במרץ 1930 בנאבל, נפטרה ב־30 ביולי 2022 בישראל בגיל 92 (מאומת בקובץ IN
+2 CONC SEE לשנת 2023, שורה 64229, קוד מדינה 99207, רישום 3017).
 1 SOUR @S4@
 1 SOUR @S64@
 0 @I67@ INDI
@@ -1488,6 +1507,14 @@
 2 CONT נולד בספקס שבתוניסיה. נישא לסימון, צרפתייה. בנם היחיד הוא דידיה.
 1 SOUR @S96@
 1 SOUR @S101@
+1 SOUR @S102@
+1 NOTE הקשר למקור טרם אומת — דוד בוחניק (1930–2017), אביניון
+2 CONT מראה מקום: INSEE/matchID Ck-KZuYZnOaa (קובץ 2017, שורה 451705; אביניון, תעודה 1653).
+2 CONT מה מתאים: David Bouhnik, נולד ב־2.2.1930 בספקס, נפטר ב־25.9.2017 באביניון — תואם לשם, לשנת הלידה 1930 ולספקס בעדות קולט.
+2 CONT מה חסר או סותר: מפתח INSEE אינו כולל שמות הורים (פליקס ומירה כהן) או שם בת הזוג (סימון).
+2 CONT שאלה לאימות: האם ההעתק המלא של תעודת הפטירה באביניון (2017, תעודה 1653) מזהה את ההורים פליקס בוחניק ומירה כהן ואת בת הזוג סימון?
+2 CONT מקור: https://deces.matchid.io/id/Ck-KZuYZnOaa
+2 CONT מקור: https://www.acte-deces.fr/recherche-deces-famille-bouhnik
 0 @I77@ INDI
 1 NAME אלי בוחניק
 1 NAME אלי /בוחניק/
@@ -1516,6 +1543,14 @@
 2 CONT נולד בספקס שבתוניסיה. נישא למוניק בספקס. בתם היחידה היא לטיסיה.
 1 SOUR @S96@
 1 SOUR @S101@
+1 SOUR @S102@
+1 NOTE הקשר למקור טרם אומת — מוריס מושי בוחניק (1938–2018), ניס
+2 CONT מראה מקום: INSEE/matchID K1j6NmDhzSg7 (קובץ 2018, שורה 280562; ניס, תעודה 2383).
+2 CONT מה מתאים: Maurice Mouchi Bouhnik, נולד ב־17.5.1938 בספקס, נפטר ב־2.6.2018 בניס — תואם לשם, לשנת הלידה 1938 ולספקס בעדות קולט.
+2 CONT מה חסר או סותר: מפתח INSEE אינו כולל שמות הורים (פליקס ומירה כהן) או שם בת הזוג (מוניק).
+2 CONT שאלה לאימות: האם ההעתק המלא של תעודת הפטירה בניס (2018, תעודה 2383) מזהה את ההורים פליקס בוחניק ומירה כהן ואת בת הזוג מוניק?
+2 CONT מקור: https://deces.matchid.io/id/K1j6NmDhzSg7
+2 CONT מקור: https://www.acte-deces.fr/recherche-deces-famille-bouhnik
 0 @I79@ INDI
 1 NAME דניז בוחניק
 1 NAME דניז /בוחניק/
@@ -1672,6 +1707,16 @@
 1 NOTE קלמנט מרואני
 2 CONT אחיו למחצה של פליקס בוחניק. השניים בני אותה אם ואבות שונים. שמות ההורים לא נמסרו.
 1 SOUR @S101@
+1 SOUR @S105@
+1 SOUR @S104@
+1 NOTE הקשר למקור טרם אומת — קלמנט רחמין מרואני (1910–1994), יליד ספקס
+2 CONT מראה מקום: INSEE/matchID y5pRkHy-1IlU (קובץ 1994, שורה 196803; פריז 11, תעודה 81); JORT ספקס 1962/021, 1964/027 ו־1978/053.
+2 CONT מה מתאים: האדם היחיד בשם Clément Maruani יליד ספקס בכל מאגר INSEE (1.10.1910 ספקס – 31.1.1994 פ
+2 CONC ריז 11); שנות לידתו מתאימות לאח צעיר למחצה של פליקס (1901), ופרסומי JORT מתעדים סוחר בשם זה בספקס שעזב לצמיתות את תוניסיה.
+2 CONT מה חסר או סותר: מפתח INSEE ופרסומי JORT אינם מפרטים שמות הורים או קרבה לפליקס בוחניק.
+2 CONT שאלה לאימות: האם העתק מלא של תעודת הפטירה (פריז רובע 11, 31.1.1994, תעודה 81) מאשר את שם האם המשותפת לפליקס בוחניק ולקלמנט מרואני?
+2 CONT מקור: https://deces.matchid.io/id/y5pRkHy-1IlU
+2 CONT מקור: https://jort.tn/view/journal-officiel/fr/1978/053/avis-13698/
 0 @I94@ INDI
 1 NAME מרים בוחניק
 1 SEX F
@@ -1777,6 +1822,138 @@
 1 NOTE מירי
 2 CONT הורים — רוברט (נסים) בוחניק ועדה.
 1 SOUR @S101@
+0 @I109@ INDI
+1 NAME אברהם שממה
+1 NAME Abraham /Semamah/
+1 SEX M
+1 BIRT
+2 DATE 17 JAN 1872
+2 PLAC Bône (Annaba), Algeria
+2 SOUR @S13@
+1 DEAT
+2 DATE 8 MAY 1873
+2 PLAC Bône (Annaba), Algeria
+2 SOUR @S74@
+1 FAMC @F15@
+1 NOTE אברהם שממה
+2 CONT Abraham Semamah
+2 CONT בנם של מרדכי שממה ונג׳מה שוואט. נולד ב־17 בינואר 1872 בבון (ANOM, תעודת לידה מס׳ 22, rue de l
+2 CONC a Surprise; עד: הרב מרדכי אנקאווה) ונפטר ב־8 במאי 1873 בבון (ANOM, תעודת פטירה מס׳ 154, החוזרת על תאריך הלידה). ילד שונה מאברהם חיים (1879–1881).
+1 SOUR @S13@
+1 SOUR @S74@
+0 @I110@ INDI
+1 NAME שועא שממה
+1 NAME Choua /Chemama/
+1 SEX M
+1 BIRT
+2 DATE 30 AUG 1873
+2 PLAC Bône (Annaba), Algeria
+2 SOUR @S12@
+1 FAMC @F15@
+1 NOTE שועא שממה
+2 CONT Choua Chemama
+2 CONT בנם של מרדכי שממה ונג׳מה שוואט. אומת בתעודת לידה אזרחית (ANOM Bône, תעודה מס׳ 330): נולד ב־30 באוגוסט 1873 בשעה 21:00 ב־rue de l'Arsenal בבון.
+1 SOUR @S12@
+0 @I111@ INDI
+1 NAME אברהם חיים שממה
+1 NAME Abraham Haim /Chemama/
+1 SEX M
+1 BIRT
+2 DATE ABT OCT 1879
+2 PLAC Bône (Annaba), Algeria
+2 SOUR @S14@
+1 DEAT
+2 DATE 11 JAN 1881
+2 PLAC Bône (Annaba), Algeria
+2 SOUR @S14@
+1 FAMC @F15@
+1 NOTE אברהם חיים שממה
+2 CONT Abraham Haïm Chemama
+2 CONT בנם של מרדכי שממה ונג׳מה שוואט. אומת בתעודת פטירה אזרחית (ANOM Bône, תעודה מס׳ 39): נפטר ב־11 ב
+2 CONC ינואר 1881 ב־rue du 4 Septembre בבון בגיל 15 חודשים (יליד ~אוקטובר 1879). ילד שונה מאברהם (1872–1873).
+1 SOUR @S14@
+0 @I112@ INDI
+1 NAME נסים אדמונד שממה
+1 NAME Nessim Edmond /Chemama/
+1 SEX M
+1 BIRT
+2 DATE 28 AUG 1881
+2 PLAC Bône (Annaba), Algeria
+2 SOUR @S15@
+1 DEAT
+2 DATE 31 MAR 1965
+2 PLAC Courbevoie, France
+2 SOUR @S15@
+1 FAMC @F15@
+1 NOTE נסים אדמונד שממה
+2 CONT Nessim Edmond Chemama
+2 CONT בנם של מרדכי שממה ונג׳מה שוואט. אומת בתעודת לידה אזרחית (ANOM Bône, תעודה מס׳ 469): נולד ב־28 ב
+2 CONC אוגוסט 1881 ב־rue du 4 Septembre בבון. הערת השוליים מאמתת את פטירתו בקורבבואה (Courbevoie, Sein
+2 CONC e) שבצרפת ב־31 במרץ 1965. לפי עצי Geneanet הוא אביה של נג׳ימה אודט שממה (אשת מוריס כהן בולקיה).
+1 SOUR @S15@
+1 SOUR @S6@
+1 SOUR @S7@
+0 @I113@ INDI
+1 NAME שמעון שממה
+1 NAME Simon /Chemama/
+1 SEX M
+1 BIRT
+2 DATE 8 APR 1888
+2 PLAC Tunis, Tunisia
+2 SOUR @S21@
+1 FAMC @F15@
+1 NOTE שמעון שממה
+2 CONT Simon Chemama
+2 CONT בנם של מרדכי שממה ונג׳מה שוואט. אומת בפנקס הגיוס הצבאי הצרפתי בתוניס (CADN 8TU/2/4 מס׳ 174, מחז
+2 CONC ור 1908): נולד ב־8 באפריל 1888 בתוניס; הוריו נרשמו בחיים ומתגוררים בתאלה בשנת 1908. שירת בגדו
+2 CONC ד הזואבים ה־4 ונפצע מכוויות קור במלחמת העולם הראשונה.
+1 SOUR @S21@
+1 SOUR @S19@
+0 @I114@ INDI
+1 NAME טאיטה רן רנה נתף
+1 NAME Taita Reine Renee /Nataf/
+1 SEX F
+1 BIRT
+2 DATE 17 APR 1918
+2 PLAC Tunisia
+2 SOUR @S64@
+1 DEAT
+2 DATE 16 FEB 2011
+2 PLAC Frouzins, France
+2 SOUR @S64@
+1 FAMS @F35@
+1 NOTE טאיטה רן רנה נתף
+2 CONT Taita Reine Renée Nataf
+2 CONT אשתו של לוסיאן (פרג׳י) כהן בולקיה. מאומתת כאשתו בצו הרשמי של ממשלת תוניסיה (JORT צו 85-180 מ־25
+2 CONC .1.1985) ובמאגר INSEE (urU9aJb6Yb5C, קובץ 2011 שורה 111614): נולדה ב־17 באפריל 1918 בתוניסיה ונ
+2 CONC פטרה ב־16 בפברואר 2011 ב־Frouzins שבצרפת (רישום 13 — אותה עיר שבה נפטר לוסיאן ב־2015).
+1 SOUR @S103@
+1 SOUR @S64@
+1 SOUR @S6@
+1 SOUR @S7@
+0 @I115@ INDI
+1 NAME נג׳ימה אודט שממה
+1 NAME Njaima Odette /Chemama/
+1 SEX F
+1 BIRT
+2 DATE 18 JUN 1917
+2 PLAC Beja, Tunisia
+2 SOUR @S64@
+1 DEAT
+2 DATE 27 APR 2018
+2 PLAC Sarcelles, France
+2 SOUR @S64@
+1 FAMS @F36@
+1 NOTE נג׳ימה אודט שממה
+2 CONT Njaima Odette Chemama
+2 CONT אשתו של מוריס (משה) כהן בולקיה. מאומתת במאגר INSEE (6b0nfgHnb7gX, קובץ 2018 שורה 276876): נולד
+2 CONC ה ב־18 ביוני 1917 בבג׳ה (Béja) שבתוניסיה ונפטרה ב־27 באפריל 2018 ב־Sarcelles שבצרפת בגיל 100 (ר
+2 CONC ישום 151 — אותה עיר שבה נפטר מוריס ב־2013). בעצי Geneanet (raphaelcn, poup0107) היא מתועדת כבת
+2 CONC ו של נסים אדמונד שממה (1881–1965), כלומר נישואי בני דודים ראשונים; שיוך האב ממתין לתעודת לידה אזרחית מבג׳ה.
+1 SOUR @S64@
+1 SOUR @S6@
+1 SOUR @S7@
+1 SOUR @S15@
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -1909,14 +2086,23 @@
 0 @F15@ FAM
 1 HUSB @I26@
 1 WIFE @I27@
+1 CHIL @I109@
+1 CHIL @I110@
 1 CHIL @I22@
 1 CHIL @I23@
+1 CHIL @I111@
+1 CHIL @I112@
+1 CHIL @I113@
 1 SOUR @S5@
 1 SOUR @S6@
 1 SOUR @S8@
+1 SOUR @S13@
 1 SOUR @S12@
 1 SOUR @S11@
 1 SOUR @S10@
+1 SOUR @S14@
+1 SOUR @S15@
+1 SOUR @S74@
 1 SOUR @S21@
 0 @F16@ FAM
 1 HUSB @I28@
@@ -2053,6 +2239,18 @@
 1 CHIL @I104@
 1 CHIL @I105@
 1 SOUR @S101@
+0 @F35@ FAM
+1 HUSB @I50@
+1 WIFE @I114@
+1 SOUR @S103@
+1 SOUR @S64@
+1 SOUR @S6@
+0 @F36@ FAM
+1 HUSB @I51@
+1 WIFE @I115@
+1 SOUR @S64@
+1 SOUR @S6@
+1 SOUR @S7@
 0 @S1@ SOUR
 1 TITL עץ המשפחה של מני ב־Ancestry
 1 PUBL https://www.ancestry.com/
@@ -2571,4 +2769,36 @@
 1 TITL מפתח הפטירות הצרפתי למשפחת בוחניק · Acte Décès לפי INSEE
 1 PUBL https://www.acte-deces.fr/recherche-deces-famille-bouhnik
 1 NOTE רשומות מועמדות באביניון ובניס. הנתונים מבוססים על אותו מאגר כמו matchID. שמות ההורים אינם מופיעים במפתח.
+0 @S103@ SOUR
+1 TITL Journal officiel de la République tunisienne · צו 85-180 מ־25 בינואר 1985 (גיליון 11, עמ׳ 206)
+1 PUBL https://jort.tn/view/journal-officiel/fr/1985/011/decret-85-180/
+1 NOTE צו רשמי בדבר אובדן אזרחות תוניסאית (סעיף 30 לקוד האזרחות, פורסם ב־8.2.1985): מתעד במפורש את Fra
+2 CONC dji Lucien fils de Joseph Boulakia, יליד 3 במרץ 1913 בתוניס, לצד אשתו Reine Renée Nataf ובתם Mi
+2 CONC chèle Fortunée. מקור מדינתי ראשוני המאמת הן את יום הלידה המדויק והן את שם האב יוסף בולקיה.
+0 @S104@ SOUR
+1 TITL Journal officiel de la République tunisienne · פרסומים משפטיים בספקס על קלמנט מרואני (1962–1978)
+1 PUBL https://jort.tn/view/journal-officiel/fr/1978/053/avis-13698/
+1 NOTE שלושה פרסומים רשמיים ב־JORT המתעדים את הסוחר Clément Maruani בספקס: גיליון 1962/021 (avis-10-16
+2 CONC , פסק דין מס׳ 140 של בית המשפט בספקס מ־24.3.1962 לאישור הסדר נושים מול הכונס מוחמד כראי), גיליו
+2 CONC ן 1964/027 (מכירות פומביות של קרקעות ומטעי שקדים בספקס), וגיליון 1978/053 (avis-13698, הודעת מכ
+2 CONC ירה של STB המתארת אותו כמי שהתגורר בעבר בספקס ועזב לצמיתות את תוניסיה). אין בפרסומים שמות הורים.
+0 @S105@ SOUR
+1 TITL מאגר הפטירות הצרפתי (matchID / INSEE) · קלמנט רחמין מרואני ומוריס מרואני, ילידי ספקס
+1 PUBL https://deces.matchid.io/id/y5pRkHy-1IlU
+1 NOTE Clément Rahmine Maruani: נולד ב־1 באוקטובר 1910 בספקס, נפטר ב־31 בינואר 1994 ברובע ה־11 בפריז ב
+2 CONC גיל 83, תעודה מס׳ 81 (קובץ 1994, שורה 196803) — היחיד בשם קלמנט מרואני יליד ספקס בכל מאגר INSEE
+2 CONC . באותו מאגר ובאותו רובע נרשם גם Maurice Moïse Serge Maruani (7.6.1941 ספקס – 12.5.2020 פריז 11
+2 CONC , תעודה 192, ewPxY99I84C2). המפתח אינו כולל שמות הורים; הזמנת תעודה 81 המלאה מפריז 11 צפויה לחש
+2 CONC וף את שם אמו של קלמנט (המשותפת לו ולפליקס בוחניק לפי העדות).
+0 @S106@ SOUR
+1 TITL Archives nationales (France) · מפתח התאזרחויות 1848–1883, BB/27/1244/2 (מרדכי בן אברהם שממה)
+1 PUBL https://francearchives.gouv.fr/fr/facomponent/834feabefd436fd3545f97748a49eb05dd008615
+1 NOTE רשומת אינדקס רשמית בקובץ לשכת החותם (Fichier du bureau du Sceau, FRAN_IR_057402), תיק BB/27/124
+2 CONC 4/2 (חלק LEV–MAR): MARDOCHÉE BEN ABRAHAM SCHEMAMA. מתעדת קיום תיק אזרחות/התאזרחות נפרד למרדכי ב
+2 CONC ן אברהם שממה בשנים 1848–1883; עיון בכרטיסייה ובתיק BB/11 המתאים עשוי לחשוף את תאריך לידתו המדויק ואת הורי אשתו נג׳מה שוואט.
+0 @S107@ SOUR
+1 TITL Archives nationales (France) · מפתח התאזרחויות 1848–1883, BB/27/1245/1 (רחמונה בת פריג׳ה שוואט)
+1 PUBL https://francearchives.gouv.fr/fr/facomponent/1d9939bd86f39453ac84feceefd11688273a6bd5
+1 NOTE רשומת אינדקס רשמית בקובץ לשכת החותם (FRAN_IR_057402), תיק BB/27/1245/1 (חלק PAQ–RAR): RAHMONN
+2 CONC A BENT FRIDJA CHAOUAT veuve SCHEMAMA. ממקדת במדויק את תיבת הכרטיסייה לאיתור מספר תיק ההתאזרחות ב־BB/11.
 0 TRLR
