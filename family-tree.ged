@@ -567,9 +567,9 @@
 1 NAME מרדכי /שממה/
 1 SEX M
 1 BIRT
-2 DATE ABT 1846
-2 PLAC Bône (Annaba), Algeria
-2 SOUR @S10@
+2 DATE 1847
+2 PLAC Tunis, Tunisia
+2 SOUR @S106@
 1 DEAT
 2 DATE AFT 1908
 2 SOUR @S21@
@@ -577,16 +577,17 @@
 1 FAMC @F18@
 2 NOTE מודעת 1884 מציינת ישירות את אברהם ורחמונה כהוריו של מרדכי.
 1 NOTE מרדכי שממה
-2 CONT Mardochée Chemama Semamah
-2 CONT דור 6 · רישומי בון, 1872–1883. בין הרישומים שבהם הוא נזכר כאב: אברהם (1872, גיל 24, סוחר), שוע
-2 CONC א (1873, גיל 24, סוחר), רוזין (1875, גיל 27, סוחר), פורטונה (1877, גיל 31, סוחר טבק), פטירת אבר
-2 CONC הם חיים (1881, גיל 15 חודשים) ונסים אדמונד (1881, גיל 36, סוחר טבק). בולו (2005) מחבר את הסוח
-2 CONC ר מבון ללידות שמעון (1888) ומשה (1890) בתוניס. מופיע בראש האבלים במודעת רחמונה שוואט (19.10.189
-2 CONC 8), ובפנקס הגיוס של שמעון (1908) רשום בתאלה ללא סימון פטירה. אברהם יליד 1872 נפטר במאי 1873. אב
-2 CONC רהם חיים, שנפטר בינואר 1881, היה ילד אחר. מרדכי חתום כעד בלידת אסתר וכדודה בפטירתה. ייתכן שהי
-2 CONC ה אחיו של פריג׳ה, אך לא ידוע מאיזה צד היה הדוד. הורי פריג׳ה לבדם אינם ההוכחה; מודעת 1884 מזכיר
-2 CONC ה ישירות את הוריו של מרדכי. בארכיון הלאומי של צרפת (FRAN_IR_057402) אותר תיק ההתאזרחות של SCHEM
-2 CONC AMA, Mardochée Ben Abraham: צו התאזרחות מ־15 בינואר 1874, סימול תיק BB/11/1245/B.
+2 CONT Mardochée ben Abraham Schemama (Chemama / Semamah)
+2 CONT דור 6 · צו התאזרחות צרפתי רשמי אותר ונקרא ישירות ב־Gallica (*Bulletin des lois de la Républiqu
+2 CONC e française*, סדרה 12, חלק משלים, חוברת 704, עמ׳ 358, צו מס׳ 5072, ורסאי, 15 בינואר 1874, סעי
+2 CONC ף 6°): ״Mardochée ben Abraham Schemama, négociant, monogame, né à Tunis en 1847, demeurant à Bô
+2 CONC ne (Constantine)״ — מאמת ישירות את שנת הלידה (1847), עיר הלידה (תוניס), שם האב (אברהם), משלח הי
+2 CONC ד (סוחר) והמגורים בבון, ותואם במדויק את תיק ההתאזרחות בארכיון הלאומי של צרפת (BB/11/1245/B). בר
+2 CONC ישומי בון (1872–1883) נזכר כאב ל־אברהם (1872), שועא (1873), רוזין (1875), פורטונה (1877), אברה
+2 CONC ם חיים (נפ׳ 1881 בגיל 15 חודשים) ונסים אדמונד (1881). בולו (2005) מחבר את הסוחר מבון ללידות שמע
+2 CONC ון (1888) ומשה (1890) בתוניס. מופיע בראש האבלים במודעת רחמונה שוואט (19.10.1898), ובפנקס הגיו
+2 CONC ס של שמעון (1908) רשום בתאלה ללא סימון פטירה. מרדכי חתום כעד בלידת אסתר בת פריג׳ה וכדודה בפטירת
+2 CONC ה; לא צוין מאיזה צד היה הדוד. מודעת 1884 מזכירה ישירות את הוריו של מרדכי.
 1 SOUR @S6@
 1 SOUR @S8@
 1 SOUR @S13@
@@ -610,11 +611,14 @@
 2 CONT מה חסר או סותר: לא צוין אם הדוד הוא מצד האב, מצד האם או דרך נישואין. אין להסיק אחווה בין מרדכי לפריג׳ה.
 2 CONT שאלה לאימות: האם מסמך נוסף מציין אם מרדכי היה אחיו של פריג׳ה או קרוב דרך צד אחר?
 2 CONT מקור: https://recherche-bases-anom.culture.gouv.fr/ark:/61561/61ed7fe371c28d21308b4aa3139f1cf2
-1 NOTE הקשר למקור טרם אומת — תיק התאזרחות BB/11/1245/B למרדכי בן אברהם שממה (15.1.1874)
-2 CONT מראה מקום: Archives nationales (France), FRAN_IR_057402; צו 15.1.1874, תיק BB/11/1245/B.
-2 CONT מה מתאים: האינדקס מציין במפורש MARDOCHÉE BEN ABRAHAM SCHEMAMA, הזהה לשם הפטרונימי שבמודעות בון ותוניס (1884, 1895, 1897).
-2 CONT מה חסר או סותר: טרם הוזמנו הכרטיסייה ותיק BB/11 המלא כדי לקרוא את תאריך הלידה ואת שמות האישה והוריה.
+1 NOTE הצו אומת בסריקה; תיק BB/11 טרם הוזמן — תיק התאזרחות BB/11/1245/B וצו 5072 למרדכי בן אברהם שממה (15.1.1874)
+2 CONT מראה מקום: Bulletin des lois (XIIe série, partie suppl., B. n° 704, p. 358, N° 5072, 15.1.1874, §6°); Archives nationales FRAN_IR_057402, תיק BB/11/1245/B.
+2 CONT מה מתאים: צו 5072 בסריקת Gallica מאמת במפורש: Mardochée ben Abraham Schemama, négociant, monoga
+2 CONC me, né à Tunis en 1847, demeurant à Bône (Constantine) — תואם שם פטרונימי, מקצוע, בון ותוניס.
+2 CONT מה חסר או סותר: הצו המודפס מאמת שנת לידה (1847) ועיר לידה (תוניס), אך אינו מציין יום לידה מדוי
+2 CONC ק או את שמות הורי אשתו נג׳מה שוואט; לכך נדרש עיון בתיק BB/11/1245/B בפיירפיט.
 2 CONT שאלה לאימות: האם עיון בתיק BB/11/1245/B חושף את תאריך הלידה של מרדכי ואת שמות הורי אשתו נג׳מה שוואט?
+2 CONT מקור: https://gallica.bnf.fr/ark:/12148/bpt6k3078559b/f386.item
 2 CONT מקור: https://francearchives.gouv.fr/fr/facomponent/ad1a4abfbe95eb1a8f3a7cb2c9bd81f595e8d5c4
 0 @I27@ INDI
 1 NAME נג׳מה שוואט
@@ -1084,10 +1088,11 @@
 1 FAMS @F35@
 1 NOTE לוסיאן (פרג׳י) כהן בולקיה
 2 CONT Lucien Fradji Cohen-Boulakia
-2 CONT בנם של יוסף כהן בולקיה ופורטונה שממה. אומת בהצלבה מלאה בין מקור מדינתי ראשוני (JORT צו 85-180 מ
-2 CONC ־25.1.1985), העץ המודפס, עצי Geneanet ו־INSEE: Fradji Lucien fils de Joseph Boulakia, נולד ב־
-2 CONC 3 במרץ 1913 בתוניס, נפטר ב־6 בינואר 2015 ב־Frouzins שבצרפת (רישום 2, גיל 101). נישא לטאיטה רן ר
-2 CONC נה נתף (Taita Reine Renée Nataf, 1918–2011; מאומתת כאשתו בצו ה־JORT מ־1985 ונפטרה אף היא ב־Frouzins).
+2 CONT בנם של יוסף כהן בולקיה ופורטונה שממה. אומת בהצלבה מלאה בין הסריקה הרשמית של ממשלת תוניסיה (JOR
+2 CONC T גיליון 11 מ־8.2.1985, עמ׳ 206, צו 85-180 מ־25.1.1985, תיק 16870), העץ המודפס, עצי Geneanet ו־
+2 CONC INSEE: ״Fradji Lucien fils de Joseph Boulakia, né à Tunis le 3 mars 1913״, נפטר ב־6 בינואר 201
+2 CONC 5 ב־Frouzins שבצרפת (רישום 2, גיל 101). נישא לטאיטה רן רנה בת דניאל נתף (Taïta Reine Renée fill
+2 CONC e de Daniel Nataf, ילידת 17.4.1918 בתוניס – 2011 Frouzins; מאומתת כאשתו באותו צו JORT).
 1 SOUR @S5@
 1 SOUR @S6@
 1 SOUR @S7@
@@ -1912,26 +1917,45 @@
 0 @I114@ INDI
 1 NAME טאיטה רן רנה נתף
 1 NAME Taita Reine Renee /Nataf/
+1 NAME טאיטה רן רנה /נתף/
 1 SEX F
 1 BIRT
 2 DATE 17 APR 1918
-2 PLAC Tunisia
-2 SOUR @S64@
+2 PLAC Tunis, Tunisia
+2 SOUR @S103@
 1 DEAT
 2 DATE 16 FEB 2011
 2 PLAC Frouzins, France
 2 SOUR @S64@
 1 FAMS @F35@
+1 FAMC @F37@
 1 NOTE טאיטה רן רנה נתף
 2 CONT Taita Reine Renée Nataf
-2 CONT אשתו של לוסיאן (פרג׳י) כהן בולקיה. מאומתת כאשתו בצו הרשמי של ממשלת תוניסיה (JORT צו 85-180 מ־25
-2 CONC .1.1985) ובמאגר INSEE (urU9aJb6Yb5C, קובץ 2011 שורה 111614): נולדה ב־17 באפריל 1918 בתוניסיה ונ
-2 CONC פטרה ב־16 בפברואר 2011 ב־Frouzins שבצרפת (רישום 13 — אותה עיר שבה נפטר לוסיאן ב־2015).
+2 CONT בתו של דניאל נתף ואשתו של לוסיאן (פרג׳י) כהן בולקיה. מאומתת בהצלבה מלאה בין הסריקה הרשמית של ממ
+2 CONC שלת תוניסיה (JORT גיליון 11 מ־8.2.1985, עמ׳ 206, צו 85-180 מ־25.1.1985, תיק 16870: ״Son épous
+2 CONC e : Taïta Reine Renée fille de Daniel Nataf, née à Tunis le 17 avril 1918״) למאגר INSEE (urU9aJ
+2 CONC b6Yb5C, קובץ 2011 שורה 111614): נולדה ב־17 באפריל 1918 בתוניס ונפטרה ב־16 בפברואר 2011 ב־Frouzi
+2 CONC ns שבצרפת (רישום 13 — אותה עיר שבה נפטר לוסיאן ב־2015).
 1 SOUR @S103@
 1 SOUR @S64@
 1 SOUR @S6@
 1 SOUR @S7@
 0 @I115@ INDI
+1 NAME דניאל נתף
+1 NAME Daniel /Nataf/
+1 NAME דניאל /נתף/
+1 SEX M
+1 RESI
+2 PLAC Tunis, Tunisia
+2 SOUR @S103@
+1 FAMS @F37@
+1 NOTE דניאל נתף
+2 CONT Daniel Nataf
+2 CONT אביה של טאיטה רן רנה נתף (אשת לוסיאן כהן בולקיה). מאומת במקור מדינתי ראשוני — הסריקה הרשמית ש
+2 CONC ל Journal officiel de la République tunisienne (גיליון 11 מ־8 בפברואר 1985, עמ׳ 206, צו 85-18
+2 CONC 0 מ־25 בינואר 1985, תיק 16870): ״Son épouse : Taïta Reine Renée fille de Daniel Nataf, née à Tunis le 17 avril 1918״. שנות לידתו ופטירתו טרם תועדו.
+1 SOUR @S103@
+0 @I116@ INDI
 1 NAME נג׳ימה אודט שממה
 1 NAME Njaima Odette /Chemama/
 1 SEX F
@@ -2247,10 +2271,14 @@
 1 SOUR @S6@
 0 @F36@ FAM
 1 HUSB @I51@
-1 WIFE @I115@
+1 WIFE @I116@
 1 SOUR @S64@
 1 SOUR @S6@
 1 SOUR @S7@
+0 @F37@ FAM
+1 HUSB @I115@
+1 CHIL @I114@
+1 SOUR @S103@
 0 @S1@ SOUR
 1 TITL עץ המשפחה של מני ב־Ancestry
 1 PUBL https://www.ancestry.com/
@@ -2772,16 +2800,23 @@
 0 @S103@ SOUR
 1 TITL Journal officiel de la République tunisienne · צו 85-180 מ־25 בינואר 1985 (גיליון 11, עמ׳ 206)
 1 PUBL https://jort.tn/view/journal-officiel/fr/1985/011/decret-85-180/
-1 NOTE צו רשמי בדבר אובדן אזרחות תוניסאית (סעיף 30 לקוד האזרחות, פורסם ב־8.2.1985): מתעד במפורש את Fra
-2 CONC dji Lucien fils de Joseph Boulakia, יליד 3 במרץ 1913 בתוניס, לצד אשתו Reine Renée Nataf ובתם Mi
-2 CONC chèle Fortunée. מקור מדינתי ראשוני המאמת הן את יום הלידה המדויק והן את שם האב יוסף בולקיה.
+1 NOTE סריקה רשמית של Journal officiel de la République tunisienne (גיליון 11 מ־8.2.1985, עמ׳ 206, צ
+2 CONC ו 85-180 מ־25.1.1985 בדבר אובדן אזרחות תוניסאית לפי סעיף 30): תיק 16870 — "Fradji Lucien fils d
+2 CONC e Joseph Boulakia, né à Tunis le 3 mars 1913. Son épouse : Taïta Reine Renée fille de Daniel Na
+2 CONC taf, née à Tunis le 17 avril 1918." תיק 16865 — "Michèle Fortunée fille de Fradji Lucien Boulak
+2 CONC ia, née à Tunis le 26 août 1943" (אינה מוצגת כצומת בעץ הציבורי מטעמי פרטיות). מקור מדינתי ראשונ
+2 CONC י המאמת את אביו של לוסיאן (יוסף בולקיה), את אביה של אשתו (דניאל נתף) ואת לידת שניהם בתוניס.
 0 @S104@ SOUR
 1 TITL Journal officiel de la République tunisienne · פרסומים משפטיים בספקס על קלמנט מרואני (1962–1978)
 1 PUBL https://jort.tn/view/journal-officiel/fr/1978/053/avis-13698/
-1 NOTE שלושה פרסומים רשמיים ב־JORT המתעדים את הסוחר Clément Maruani בספקס: גיליון 1962/021 (avis-10-16
-2 CONC , פסק דין מס׳ 140 של בית המשפט בספקס מ־24.3.1962 לאישור הסדר נושים מול הכונס מוחמד כראי), גיליו
-2 CONC ן 1964/027 (מכירות פומביות של קרקעות ומטעי שקדים בספקס), וגיליון 1978/053 (avis-13698, הודעת מכ
-2 CONC ירה של STB המתארת אותו כמי שהתגורר בעבר בספקס ועזב לצמיתות את תוניסיה). אין בפרסומים שמות הורים.
+1 NOTE סריקות רשמיות מ־JORT המתעדות את הסוחר Clément Maruani בספקס: (1) גיליון 1962/021 מ־20–24 באפרי
+2 CONC ל 1962, עמ׳ 474, מודעה מס׳ 705 — תמצית פסק דין מסחרי מס׳ 140 של בית המשפט בספקס מ־24.3.1962 המא
+2 CONC שר הסדר נושים (concordat) מ־2.3.1962 בין Clément Maruani, commerçant à Sfax, לנושיו; (2) גיליו
+2 CONC ן 1964/030 מ־16.6.1964, עמ׳ 31, מודעה מס׳ 633 — מכירה פומבית ביוזמת הכונס Mohamed Karray (Syndi
+2 CONC c de la Faillite Clément Maruani); (3) גיליון 1978/053 מ־1 באוגוסט 1978, עמ׳ 2179, מודעה מס׳ C-
+2 CONC 292 — מכירה פומבית של STB (חוב 4,144.700 דינר, צו תשלום 2637 מ־2.2.1978) של 30/100 במושע ממטע ז
+2 CONC יתים בן 215 הקטר 52 אר 50 סנטיאר ("titre foncier dénommé Mahmoud n° 281.749", אתר "Fallag", יע
+2 CONC ר ספקס, 35 ק״מ דרומית־מערבית לספקס), המתארת אותו כמי שהתגורר בעבר בספקס ועזב לצמיתות את תוניסיה. אין בפרסומים שמות הורים.
 0 @S105@ SOUR
 1 TITL מאגר הפטירות הצרפתי (matchID / INSEE) · קלמנט רחמין מרואני ומוריס מרואני, ילידי ספקס
 1 PUBL https://deces.matchid.io/id/y5pRkHy-1IlU
@@ -2791,16 +2826,21 @@
 2 CONC , תעודה 192, ewPxY99I84C2). המפתח אינו כולל שמות הורים; הזמנת תעודה 81 המלאה מפריז 11 צפויה לחש
 2 CONC וף את שם אמו של קלמנט (המשותפת לו ולפליקס בוחניק לפי העדות).
 0 @S106@ SOUR
-1 TITL Archives nationales (France) · תיק התאזרחות BB/11/1245/B (מרדכי בן אברהם שממה, צו 15.1.1874)
-1 PUBL https://francearchives.gouv.fr/fr/facomponent/ad1a4abfbe95eb1a8f3a7cb2c9bd81f595e8d5c4
-1 NOTE רשומת אינדקס אישית מאומתת בקובץ לשכת החותם (Fichier du bureau du Sceau, FRAN_IR_057402, BB/27/1
-2 CONC 241/1–BB/27/1247): SCHEMAMA, Mardochée Ben Abraham (מופיע גם כ־MARDOCHÉE BEN ABRAHAM SCHEMAMA ב
-2 CONC ־LEV–MAR) — תאריך צו ההתאזרחות: **15 בינואר 1874** (1874/01/15), מספר התיק בארכיון הלאומי: **BB
-2 CONC /11/1245/B**. הזמנת התיק בפיירפיט־סור־סן היא הנתיב הישיר ביותר לתאריך לידתו המדויק ולהורי אשתו נג׳מה שוואט.
+1 TITL Bulletin des lois (1874, צו 5072) וארכיון צרפת BB/11/1245/B · התאזרחות מרדכי בן אברהם שממה
+1 PUBL https://gallica.bnf.fr/ark:/12148/bpt6k3078559b/f386.item
+1 NOTE סריקה רשמית ב־Gallica (*Bulletin des lois de la République française*, XIIe série, Tome 9, part
+2 CONC ie supplémentaire, B. n° 704, עמ׳ 358, צו מס׳ 5072, ורסאי, 15 בינואר 1874, סעיף 6°): "6° Mardoc
+2 CONC hée ben Abraham Schemama, négociant, monogame, né à Tunis en 1847, demeurant à Bône (Constantin
+2 CONC e)". מוצלב עם רשומת האינדקס בארכיון הלאומי של צרפת (FRAN_IR_057402, FranceArchives): SCHEMAMA
+2 CONC , Mardochée Ben Abraham, צו 15.1.1874, סימול תיק BB/11/1245/B. הזמנת תיק BB/11/1245/B בפיירפיט־
+2 CONC סור־סן נדרשת רק ליום הלידה המדויק ולהורי אשתו נג׳מה שוואט.
 0 @S107@ SOUR
-1 TITL Archives nationales (France) · תיק התאזרחות BB/11/1260/B (רחמונה בת פריג׳ה שוואט, צו 8.5.1873)
-1 PUBL https://francearchives.gouv.fr/fr/facomponent/c3a41fb076af0346a697b172e5b1b5c92e3bff78
-1 NOTE רשומת אינדקס אישית מאומתת בקובץ לשכת החותם (FRAN_IR_057402, PAQ–RAR): RAHMONNA BENT FRIDJA CHAO
-2 CONC UAT veuve SCHEMAMA — תאריך צו ההתאזרחות: **8 במאי 1873** (1873/05/08), מספר התיק בארכיון הלאומי
-2 CONC : **BB/11/1260/B**. מאפשרת הזמנה ישירה של תיק ההתאזרחות המלא לבדיקת הסתירות (1812 מול 1803; פריג׳ה מול אברהם).
+1 TITL Bulletin des lois (1873, צו 4192) וארכיון צרפת BB/11/1260/B · התאזרחות רחמונה בת פריג׳ה שוואט
+1 PUBL https://gallica.bnf.fr/ark:/12148/bpt6k3078618r/f1563.item
+1 NOTE סריקה רשמית ב־Gallica (*Bulletin des lois de la République française*, XIIe série, Tome 7, part
+2 CONC ie supplémentaire, B. n° 641, עמ׳ 1533, צו מס׳ 4192, פריז, 8 במאי 1873, סעיף 104°): "104° La da
+2 CONC me Rahmonna-bent-Fridja-Chaouat, veuve d’Abraham Schemama, sans profession, née en 1812 à Tunis
+2 CONC , demeurant à Bône (Constantine)". מוצלב עם רשומת האינדקס בארכיון הלאומי של צרפת (FRAN_IR_05740
+2 CONC 2, FranceArchives): RAHMONNA BENT FRIDJA CHAOUAT veuve SCHEMAMA, צו 8.5.1873, סימול תיק BB/11/1
+2 CONC 260/B. הזמנת התיק המלא בפיירפיט־סור־סן תכריע בסתירות (1812 מול גיל 95 ב־1898; פריג׳ה מול אברהם).
 0 TRLR
